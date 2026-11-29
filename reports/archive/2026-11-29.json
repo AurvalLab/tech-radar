@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-11-29",
+  "generated_at": "2026-11-29T03:48:15.439732+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1474398429",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 69.3,
+      "stars": 154,
+      "points": 0,
+      "name": "CodeGeek04/agent-desktop-fleet",
+      "title": "CodeGeek04/agent-desktop-fleet",
+      "description": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "original_text": "Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console",
+      "display_line": "📈 [69.3分 ⭐154] CodeGeek04/agent-desktop-fleet",
+      "url": "https://github.com/CodeGeek04/agent-desktop-fleet"
+    },
+    {
+      "id": "repo:1473475459",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 63.8,
+      "stars": 745,
+      "points": 0,
+      "name": "sol1560/Captae",
+      "title": "sol1560/Captae",
+      "description": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "original_text": "Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants",
+      "display_line": "📈 [63.8分 ⭐745] sol1560/Captae",
+      "url": "https://github.com/sol1560/Captae"
+    },
+    {
+      "id": "repo:1473605386",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 61.7,
+      "stars": 210,
+      "points": 0,
+      "name": "GGarces36/ai-coding-agent-tool",
+      "title": "GGarces36/ai-coding-agent-tool",
+      "description": "AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling",
+      "original_text": "AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling",
+      "display_line": "📈 [61.7分 ⭐210] GGarces36/ai-coding-agent-tool",
+      "url": "https://github.com/GGarces36/ai-coding-agent-tool"
+    }
+  ]
+}

@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-11-28
+- 日期：2026-11-29
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. milkfrogdev/pond
+## 1. CodeGeek04/agent-desktop-fleet
 
-- 信号：63.0 分 · 1 stars
-- 链接：https://github.com/milkfrogdev/pond
+- 信号：69.3 分 · 154 stars
+- 链接：https://github.com/CodeGeek04/agent-desktop-fleet
 
-本地 Agent 浏览器 MCP：让 Claude Code、Codex、Antigravity、WorkBuddy 自动操作浏览器，直接复用已登录的日常 Chrome/Edge，免重登、不抢焦点、随时人工接管 | Local AI Agent browser MCP server: let Claude Code, Codex, Antigravity & WorkBuddy automate your real logged-in Chrome/Edge — no re-login, zero focus steal, human handoff, pure CDP
+Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
 
-## 2. zer0person/github-locker-mcp
+## 2. sol1560/Captae
 
-- 信号：62.8 分 · 2 stars
-- 链接：https://github.com/zer0person/github-locker-mcp
+- 信号：63.8 分 · 745 stars
+- 链接：https://github.com/sol1560/Captae
 
-MCP server for GitHub.Locker: find open-source GitHub projects by task, see trending repos and read plain-language summaries.
+Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
 
-## 3. kamalnandana/viruagent-automation-cli
+## 3. GGarces36/ai-coding-agent-tool
 
-- 信号：58.9 分 · 100 stars
-- 链接：https://github.com/kamalnandana/viruagent-automation-cli
+- 信号：61.7 分 · 210 stars
+- 链接：https://github.com/GGarces36/ai-coding-agent-tool
 
-ViruAgent Automation CLI: AI agent-powered command-line system for streamlined workflow automation a
+AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling

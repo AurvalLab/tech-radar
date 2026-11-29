@@ -299,7 +299,10 @@
     "repo:1471624301",
     "repo:1474159750",
     "repo:1473880007",
-    "repo:1473823086"
+    "repo:1473823086",
+    "repo:1474398429",
+    "repo:1473475459",
+    "repo:1473605386"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -601,7 +604,10 @@
     "https://github.com/nexu-io/opengame",
     "https://github.com/milkfrogdev/pond",
     "https://github.com/zer0person/github-locker-mcp",
-    "https://github.com/kamalnandana/viruagent-automation-cli"
+    "https://github.com/kamalnandana/viruagent-automation-cli",
+    "https://github.com/CodeGeek04/agent-desktop-fleet",
+    "https://github.com/sol1560/Captae",
+    "https://github.com/GGarces36/ai-coding-agent-tool"
   ],
-  "last_checked": "2026-11-28T04:46:09.697993+00:00"
+  "last_checked": "2026-11-29T03:48:15.441072+00:00"
 }
