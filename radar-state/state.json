@@ -302,7 +302,10 @@
     "repo:1473823086",
     "repo:1474398429",
     "repo:1473475459",
-    "repo:1473605386"
+    "repo:1473605386",
+    "repo:1476498342",
+    "repo:1476895190",
+    "repo:1473772711"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -607,7 +610,10 @@
     "https://github.com/kamalnandana/viruagent-automation-cli",
     "https://github.com/CodeGeek04/agent-desktop-fleet",
     "https://github.com/sol1560/Captae",
-    "https://github.com/GGarces36/ai-coding-agent-tool"
+    "https://github.com/GGarces36/ai-coding-agent-tool",
+    "https://github.com/JustVugg/bunshin",
+    "https://github.com/c1982/imece",
+    "https://github.com/Godswill1234-ux/pursr-qa-tool"
   ],
-  "last_checked": "2026-11-29T03:48:15.441072+00:00"
+  "last_checked": "2026-11-30T04:18:03.355671+00:00"
 }

@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-11-30",
+  "generated_at": "2026-11-30T04:18:03.354100+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1476498342",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 68.2,
+      "stars": 12,
+      "points": 0,
+      "name": "JustVugg/bunshin",
+      "title": "JustVugg/bunshin",
+      "description": "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console.",
+      "original_text": "Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console.",
+      "display_line": "🆕 [68.2分 ⭐12] JustVugg/bunshin",
+      "url": "https://github.com/JustVugg/bunshin"
+    },
+    {
+      "id": "repo:1476895190",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 59.0,
+      "stars": 6,
+      "points": 0,
+      "name": "c1982/imece",
+      "title": "c1982/imece",
+      "description": "Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.",
+      "original_text": "Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.",
+      "display_line": "🆕 [59.0分 ⭐6] c1982/imece",
+      "url": "https://github.com/c1982/imece"
+    },
+    {
+      "id": "repo:1473772711",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 54.2,
+      "stars": 212,
+      "points": 0,
+      "name": "Godswill1234-ux/pursr-qa-tool",
+      "title": "Godswill1234-ux/pursr-qa-tool",
+      "description": "Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool",
+      "original_text": "Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool",
+      "display_line": "📈 [54.2分 ⭐212] Godswill1234-ux/pursr-qa-tool",
+      "url": "https://github.com/Godswill1234-ux/pursr-qa-tool"
+    }
+  ]
+}

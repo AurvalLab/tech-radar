@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-11-29
+- 日期：2026-11-30
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. CodeGeek04/agent-desktop-fleet
+## 1. JustVugg/bunshin
 
-- 信号：69.3 分 · 154 stars
-- 链接：https://github.com/CodeGeek04/agent-desktop-fleet
+- 信号：68.2 分 · 12 stars
+- 链接：https://github.com/JustVugg/bunshin
 
-Run many lightweight sandboxed Linux desktops for AI agents on your own computer: microVMs, MCP tools and a live console
+Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console.
 
-## 2. sol1560/Captae
+## 2. c1982/imece
 
-- 信号：63.8 分 · 745 stars
-- 链接：https://github.com/sol1560/Captae
+- 信号：59.0 分 · 6 stars
+- 链接：https://github.com/c1982/imece
 
-Local media downloader and library for macOS, Windows and Linux, with a browser extension and an MCP server for AI assistants
+Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.
 
-## 3. GGarces36/ai-coding-agent-tool
+## 3. Godswill1234-ux/pursr-qa-tool
 
-- 信号：61.7 分 · 210 stars
-- 链接：https://github.com/GGarces36/ai-coding-agent-tool
+- 信号：54.2 分 · 212 stars
+- 链接：https://github.com/Godswill1234-ux/pursr-qa-tool
 
-AI Coding Agent toolkit for Claude Code and OpenAI Codex with setup-configured tooling
+Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool
