@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-11-30
+- 日期：2026-12-01
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. JustVugg/bunshin
+## 1. sherwinvishesh/clara
 
-- 信号：68.2 分 · 12 stars
-- 链接：https://github.com/JustVugg/bunshin
+- 信号：67.3 分 · 350 stars
+- 链接：https://github.com/sherwinvishesh/clara
 
-Linux desktops for AI agents, on our own microVM engine: a new desktop in milliseconds by copying a running one. KVM, MCP tools, local console.
+Project management for software teams that work with coding agents. The board is Markdown in your repo; people use a CLI and a web board, agents use MCP.
 
-## 2. c1982/imece
+## 2. mocasus/unprompted
 
-- 信号：59.0 分 · 6 stars
-- 链接：https://github.com/c1982/imece
+- 信号：58.2 分 · 473 stars
+- 链接：https://github.com/mocasus/unprompted
 
-Share work between AI coding agents on different machines: a private peer-to-peer task network over MCP for Claude Code, Cursor and Codex. No server.
+Universal anti-slop web design skill, rules, reference tokens, and automated UI linter for AI coding agents
 
-## 3. Godswill1234-ux/pursr-qa-tool
+## 3. itsthecsguy/ratchet
 
-- 信号：54.2 分 · 212 stars
-- 链接：https://github.com/Godswill1234-ux/pursr-qa-tool
+- 信号：57.4 分 · 288 stars
+- 链接：https://github.com/itsthecsguy/ratchet
 
-Pursr QA Tool: Visual QA, Browser Automation, Accessibility Audits, Screenshot Diffing, and MCP Tool
+Typecheck your skills. Turn CLAUDE.md, AGENTS.md, and SKILL.md guardrails into deterministic rules across coding-agent harnesses.

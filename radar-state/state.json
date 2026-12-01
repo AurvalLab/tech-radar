@@ -305,7 +305,10 @@
     "repo:1473605386",
     "repo:1476498342",
     "repo:1476895190",
-    "repo:1473772711"
+    "repo:1473772711",
+    "repo:1473781940",
+    "repo:1476749632",
+    "repo:1475142672"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -613,7 +616,10 @@
     "https://github.com/GGarces36/ai-coding-agent-tool",
     "https://github.com/JustVugg/bunshin",
     "https://github.com/c1982/imece",
-    "https://github.com/Godswill1234-ux/pursr-qa-tool"
+    "https://github.com/Godswill1234-ux/pursr-qa-tool",
+    "https://github.com/sherwinvishesh/clara",
+    "https://github.com/mocasus/unprompted",
+    "https://github.com/itsthecsguy/ratchet"
   ],
-  "last_checked": "2026-11-30T04:18:03.355671+00:00"
+  "last_checked": "2026-12-01T11:55:14.963410+00:00"
 }
