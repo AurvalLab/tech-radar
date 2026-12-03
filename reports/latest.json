@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-03",
-  "generated_at": "2026-12-02T18:17:24.682967+00:00",
+  "report_date": "2026-12-04",
+  "generated_at": "2026-12-03T22:09:25.293823+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1473778101",
-      "type": "trend",
-      "emoji": "📈",
-      "score": 78.9,
-      "stars": 215,
-      "points": 0,
-      "name": "EnesKeremAYDIN/SeniorMode",
-      "title": "EnesKeremAYDIN/SeniorMode",
-      "description": "Real-world engineering knowledge for AI coding agents.",
-      "original_text": "Real-world engineering knowledge for AI coding agents.",
-      "display_line": "📈 [78.9分 ⭐215] EnesKeremAYDIN/SeniorMode",
-      "url": "https://github.com/EnesKeremAYDIN/SeniorMode"
-    },
-    {
-      "id": "repo:1478895411",
+      "id": "repo:1480273553",
       "type": "new",
       "emoji": "🆕",
-      "score": 63.2,
-      "stars": 10,
+      "score": 66.8,
+      "stars": 4,
       "points": 0,
-      "name": "test-zeus-ai/testzeus-hearth",
-      "title": "test-zeus-ai/testzeus-hearth",
-      "description": "Open-source, self-hosted browser and device farm for Kubernetes: one Selenium Grid and Playwright endpoint plus Appium on iOS simulators and Android emulators, with live view and video of every session. A free BrowserStack and Sauce Labs alternative by TestZeus, built in to the Hercules QA agent.",
-      "original_text": "Open-source, self-hosted browser and device farm for Kubernetes: one Selenium Grid and Playwright endpoint plus Appium on iOS simulators and Android emulators, with live view and video of every session. A free BrowserStack and Sauce Labs alternative by TestZeus, built in to the Hercules QA agent.",
-      "display_line": "🆕 [63.2分 ⭐10] test-zeus-ai/testzeus-hearth",
-      "url": "https://github.com/test-zeus-ai/testzeus-hearth"
+      "name": "441777523/gemini-local-master-hub",
+      "title": "441777523/gemini-local-master-hub",
+      "description": "Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (46 tools): dual-stack browser (cua-driver + chrome-devtools), batch search/checks/edit/outline, project bootstrap, UTF-8 PowerShell, WinRT OCR, Vision crop, shared MEMORY.md & auto update alerts over Cloudflare Tunnel.",
+      "original_text": "Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (46 tools): dual-stack browser (cua-driver + chrome-devtools), batch search/checks/edit/outline, project bootstrap, UTF-8 PowerShell, WinRT OCR, Vision crop, shared MEMORY.md & auto update alerts over Cloudflare Tunnel.",
+      "display_line": "🆕 [66.8分 ⭐4] 441777523/gemini-local-master-hub",
+      "url": "https://github.com/441777523/gemini-local-master-hub"
     },
     {
-      "id": "repo:1474728969",
+      "id": "repo:1481116531",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 59.2,
+      "stars": 4753,
+      "points": 0,
+      "name": "wrong-nebula/forma",
+      "title": "wrong-nebula/forma",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "original_text": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "display_line": "🆕 [59.2分 ⭐4753] wrong-nebula/forma",
+      "url": "https://github.com/wrong-nebula/forma"
+    },
+    {
+      "id": "repo:1476346416",
       "type": "trend",
       "emoji": "📈",
-      "score": 58.3,
-      "stars": 324,
+      "score": 57.6,
+      "stars": 387,
       "points": 0,
-      "name": "lumtekvn/lumreels",
-      "title": "lumtekvn/lumreels",
-      "description": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "original_text": "Text to vertical video in 100+ styles: AI codes each scene (HTML/SVG/WebGL), renders a 9:16 MP4 with music and English/Vietnamese voice. MCP, CLI and REST for AI agents.",
-      "display_line": "📈 [58.3分 ⭐324] lumtekvn/lumreels",
-      "url": "https://github.com/lumtekvn/lumreels"
+      "name": "JamesDimachkie/make-the-film",
+      "title": "JamesDimachkie/make-the-film",
+      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "original_text": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
+      "display_line": "📈 [57.6分 ⭐387] JamesDimachkie/make-the-film",
+      "url": "https://github.com/JamesDimachkie/make-the-film"
     }
   ]
 }
