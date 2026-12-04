@@ -1,49 +1,49 @@
 {
   "report_date": "2026-12-04",
-  "generated_at": "2026-12-03T22:09:25.293823+00:00",
+  "generated_at": "2026-12-04T11:34:14.835059+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1480273553",
-      "type": "new",
-      "emoji": "🆕",
-      "score": 66.8,
-      "stars": 4,
-      "points": 0,
-      "name": "441777523/gemini-local-master-hub",
-      "title": "441777523/gemini-local-master-hub",
-      "description": "Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (46 tools): dual-stack browser (cua-driver + chrome-devtools), batch search/checks/edit/outline, project bootstrap, UTF-8 PowerShell, WinRT OCR, Vision crop, shared MEMORY.md & auto update alerts over Cloudflare Tunnel.",
-      "original_text": "Windows local MCP hub & Antigravity plugin for Gemini Web/Desktop (46 tools): dual-stack browser (cua-driver + chrome-devtools), batch search/checks/edit/outline, project bootstrap, UTF-8 PowerShell, WinRT OCR, Vision crop, shared MEMORY.md & auto update alerts over Cloudflare Tunnel.",
-      "display_line": "🆕 [66.8分 ⭐4] 441777523/gemini-local-master-hub",
-      "url": "https://github.com/441777523/gemini-local-master-hub"
-    },
-    {
-      "id": "repo:1481116531",
-      "type": "new",
-      "emoji": "🆕",
-      "score": 59.2,
-      "stars": 4753,
-      "points": 0,
-      "name": "wrong-nebula/forma",
-      "title": "wrong-nebula/forma",
-      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "original_text": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
-      "display_line": "🆕 [59.2分 ⭐4753] wrong-nebula/forma",
-      "url": "https://github.com/wrong-nebula/forma"
-    },
-    {
-      "id": "repo:1476346416",
+      "id": "repo:1477758234",
       "type": "trend",
       "emoji": "📈",
-      "score": 57.6,
-      "stars": 387,
+      "score": 65.0,
+      "stars": 173,
       "points": 0,
-      "name": "JamesDimachkie/make-the-film",
-      "title": "JamesDimachkie/make-the-film",
-      "description": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-      "original_text": "Agent skill for coding agents making short films and motion pieces with synced picture and sound from an open brief",
-      "display_line": "📈 [57.6分 ⭐387] JamesDimachkie/make-the-film",
-      "url": "https://github.com/JamesDimachkie/make-the-film"
+      "name": "gee-fox/geefox",
+      "title": "gee-fox/geefox",
+      "description": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
+      "original_text": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
+      "display_line": "📈 [65.0分 ⭐173] gee-fox/geefox",
+      "url": "https://github.com/gee-fox/geefox"
+    },
+    {
+      "id": "repo:1482827475",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.7,
+      "stars": 210,
+      "points": 0,
+      "name": "scarletdonorhovel/kiri-agent-extended",
+      "title": "scarletdonorhovel/kiri-agent-extended",
+      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "original_text": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
+      "display_line": "🆕 [60.7分 ⭐210] scarletdonorhovel/kiri-agent-extended",
+      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+    },
+    {
+      "id": "repo:1480470275",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 58.3,
+      "stars": 160,
+      "points": 0,
+      "name": "kasonye/browser-pilot",
+      "title": "kasonye/browser-pilot",
+      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+      "original_text": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
+      "display_line": "📈 [58.3分 ⭐160] kasonye/browser-pilot",
+      "url": "https://github.com/kasonye/browser-pilot"
     }
   ]
 }
