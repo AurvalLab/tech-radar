@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-04
+- 日期：2026-12-05
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. gee-fox/geefox
+## 1. 0xTaoZ/brain-recall
 
-- 信号：65.0 分 · 173 stars
-- 链接：https://github.com/gee-fox/geefox
+- 信号：66.7 分 · 3 stars
+- 链接：https://github.com/0xTaoZ/brain-recall
 
-GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.
+Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.
 
-## 2. scarletdonorhovel/kiri-agent-extended
+## 2. xuliang2024/wechat-notify-agent
 
-- 信号：60.7 分 · 210 stars
-- 链接：https://github.com/scarletdonorhovel/kiri-agent-extended
+- 信号：58.5 分 · 453 stars
+- 链接：https://github.com/xuliang2024/wechat-notify-agent
 
-Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.
+企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway
 
-## 3. kasonye/browser-pilot
+## 3. MassLab-SII/Harness2
 
-- 信号：58.3 分 · 160 stars
-- 链接：https://github.com/kasonye/browser-pilot
+- 信号：58.5 分 · 61 stars
+- 链接：https://github.com/MassLab-SII/Harness2
 
-Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.
+Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)

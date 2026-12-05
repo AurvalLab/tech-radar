@@ -317,7 +317,10 @@
     "repo:1476346416",
     "repo:1477758234",
     "repo:1482827475",
-    "repo:1480470275"
+    "repo:1480470275",
+    "repo:1484064332",
+    "repo:1477611577",
+    "repo:1477725719"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -637,7 +640,10 @@
     "https://github.com/JamesDimachkie/make-the-film",
     "https://github.com/gee-fox/geefox",
     "https://github.com/scarletdonorhovel/kiri-agent-extended",
-    "https://github.com/kasonye/browser-pilot"
+    "https://github.com/kasonye/browser-pilot",
+    "https://github.com/0xTaoZ/brain-recall",
+    "https://github.com/xuliang2024/wechat-notify-agent",
+    "https://github.com/MassLab-SII/Harness2"
   ],
-  "last_checked": "2026-12-04T11:34:14.836517+00:00"
+  "last_checked": "2026-12-05T04:29:24.553658+00:00"
 }

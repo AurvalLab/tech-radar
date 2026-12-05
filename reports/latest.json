@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-04",
-  "generated_at": "2026-12-04T11:34:14.835059+00:00",
+  "report_date": "2026-12-05",
+  "generated_at": "2026-12-05T04:29:24.552452+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1477758234",
-      "type": "trend",
-      "emoji": "📈",
-      "score": 65.0,
-      "stars": 173,
-      "points": 0,
-      "name": "gee-fox/geefox",
-      "title": "gee-fox/geefox",
-      "description": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
-      "original_text": "GeeFox — AI Agent 驱动的无代码可视化爬虫，一句话即可生成/修复/迭代爬虫工作流程，适用于数据采集、网页抓取和自动化测试。 / An AI agent-powered, no-code visual web scraper that generates, fixes, and iterates scraping workflows with a single natural language prompt, designed for data collection, web scraping, and automated testing.",
-      "display_line": "📈 [65.0分 ⭐173] gee-fox/geefox",
-      "url": "https://github.com/gee-fox/geefox"
-    },
-    {
-      "id": "repo:1482827475",
+      "id": "repo:1484064332",
       "type": "new",
       "emoji": "🆕",
-      "score": 60.7,
-      "stars": 210,
+      "score": 66.7,
+      "stars": 3,
       "points": 0,
-      "name": "scarletdonorhovel/kiri-agent-extended",
-      "title": "scarletdonorhovel/kiri-agent-extended",
-      "description": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "original_text": "Extended community fork of kiri — the fast-growing open-source agent built in Rust, with extra provider support, memory plugins and a portable Windows build.",
-      "display_line": "🆕 [60.7分 ⭐210] scarletdonorhovel/kiri-agent-extended",
-      "url": "https://github.com/scarletdonorhovel/kiri-agent-extended"
+      "name": "0xTaoZ/brain-recall",
+      "title": "0xTaoZ/brain-recall",
+      "description": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.",
+      "original_text": "Raw-RAG memory framework for coding agents. Your agents forget; brain-recall remembers for all of them: Claude Code, Codex, Gemini CLI, OpenCode, Cursor. Any past answer in <1 ms with ~2k tokens instead of 56k; 17 → 28 of 29 past-work questions. CLI + MCP server, local, zero LLM calls: a lightweight alternative to Mem0 and claude-mem.",
+      "display_line": "🆕 [66.7分 ⭐3] 0xTaoZ/brain-recall",
+      "url": "https://github.com/0xTaoZ/brain-recall"
     },
     {
-      "id": "repo:1480470275",
+      "id": "repo:1477611577",
       "type": "trend",
       "emoji": "📈",
-      "score": 58.3,
-      "stars": 160,
+      "score": 58.5,
+      "stars": 453,
       "points": 0,
-      "name": "kasonye/browser-pilot",
-      "title": "kasonye/browser-pilot",
-      "description": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
-      "original_text": "Ultra-fast, high-accuracy native CDP interactive browser QA engine & MCP server for AI coding agents.",
-      "display_line": "📈 [58.3分 ⭐160] kasonye/browser-pilot",
-      "url": "https://github.com/kasonye/browser-pilot"
+      "name": "xuliang2024/wechat-notify-agent",
+      "title": "xuliang2024/wechat-notify-agent",
+      "description": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "original_text": "企业微信推送与微信通知网关（Server酱 / PushPlus 开源替代）— Claude Code / AI Agent 一条 HTTP 发消息直达个人微信 | Self-hosted WeCom / WeChat notification & push gateway",
+      "display_line": "📈 [58.5分 ⭐453] xuliang2024/wechat-notify-agent",
+      "url": "https://github.com/xuliang2024/wechat-notify-agent"
+    },
+    {
+      "id": "repo:1477725719",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 58.5,
+      "stars": 61,
+      "points": 0,
+      "name": "MassLab-SII/Harness2",
+      "title": "MassLab-SII/Harness2",
+      "description": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)",
+      "original_text": "Harness Tax for GUI Agents — Harness², the first configurable, composable framework for cross-harness evaluation of desktop GUI agents (126 harness configurations on OSWorld)",
+      "display_line": "📈 [58.5分 ⭐61] MassLab-SII/Harness2",
+      "url": "https://github.com/MassLab-SII/Harness2"
     }
   ]
 }
