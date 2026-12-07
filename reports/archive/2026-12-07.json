@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-07",
+  "generated_at": "2026-12-07T04:20:38.580766+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1480724426",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 60.6,
+      "stars": 193,
+      "points": 0,
+      "name": "mrnote-ai/MRNote",
+      "title": "mrnote-ai/MRNote",
+      "description": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "original_text": "There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).",
+      "display_line": "📈 [60.6分 ⭐193] mrnote-ai/MRNote",
+      "url": "https://github.com/mrnote-ai/MRNote"
+    },
+    {
+      "id": "repo:1486029489",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.5,
+      "stars": 5,
+      "points": 0,
+      "name": "rickcrawford/agentpad",
+      "title": "rickcrawford/agentpad",
+      "description": "Live hardware deck for AI coding agents on Logitech MX Creative Console (Keypad + Dialpad). Monitor Claude Code, Codex, Antigravity, Gemini CLI & Cursor across 9 LCD keys, answer A-G prompts via MCP, and steer agents with physical dials.",
+      "original_text": "Live hardware deck for AI coding agents on Logitech MX Creative Console (Keypad + Dialpad). Monitor Claude Code, Codex, Antigravity, Gemini CLI & Cursor across 9 LCD keys, answer A-G prompts via MCP, and steer agents with physical dials.",
+      "display_line": "🆕 [60.5分 ⭐5] rickcrawford/agentpad",
+      "url": "https://github.com/rickcrawford/agentpad"
+    },
+    {
+      "id": "repo:1485088641",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 60.3,
+      "stars": 176,
+      "points": 0,
+      "name": "agnogad/ohmyrust",
+      "title": "agnogad/ohmyrust",
+      "description": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "original_text": "AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.",
+      "display_line": "📈 [60.3分 ⭐176] agnogad/ohmyrust",
+      "url": "https://github.com/agnogad/ohmyrust"
+    }
+  ]
+}

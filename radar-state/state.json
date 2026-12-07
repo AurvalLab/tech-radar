@@ -323,7 +323,10 @@
     "repo:1477725719",
     "repo:1483327525",
     "repo:1484575107",
-    "repo:1484661293"
+    "repo:1484661293",
+    "repo:1480724426",
+    "repo:1486029489",
+    "repo:1485088641"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -649,7 +652,10 @@
     "https://github.com/MassLab-SII/Harness2",
     "https://github.com/minpeter/agent-iphone",
     "https://github.com/Sakura-0311/Gemini-computeruse",
-    "https://github.com/bigm4ngo/peekaboo"
+    "https://github.com/bigm4ngo/peekaboo",
+    "https://github.com/mrnote-ai/MRNote",
+    "https://github.com/rickcrawford/agentpad",
+    "https://github.com/agnogad/ohmyrust"
   ],
-  "last_checked": "2026-12-06T04:02:13.012416+00:00"
+  "last_checked": "2026-12-07T04:20:38.582026+00:00"
 }

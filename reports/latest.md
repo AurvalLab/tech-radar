@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-06
+- 日期：2026-12-07
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. minpeter/agent-iphone
+## 1. mrnote-ai/MRNote
 
-- 信号：62.8 分 · 142 stars
-- 链接：https://github.com/minpeter/agent-iphone
+- 信号：60.6 分 · 193 stars
+- 链接：https://github.com/mrnote-ai/MRNote
 
-Let AI agents control a real iPhone from Linux. Read the screen, tap buttons, and type text over USB or Wi-Fi with the CLI or MCP server.
+There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).
 
-## 2. Sakura-0311/Gemini-computeruse
+## 2. rickcrawford/agentpad
 
-- 信号：60.8 分 · 17 stars
-- 链接：https://github.com/Sakura-0311/Gemini-computeruse
+- 信号：60.5 分 · 5 stars
+- 链接：https://github.com/rickcrawford/agentpad
 
-Windows desktop automation over MCP with safe daily and locally gated Full Access modes.
+Live hardware deck for AI coding agents on Logitech MX Creative Console (Keypad + Dialpad). Monitor Claude Code, Codex, Antigravity, Gemini CLI & Cursor across 9 LCD keys, answer A-G prompts via MCP, and steer agents with physical dials.
 
-## 3. bigm4ngo/peekaboo
+## 3. agnogad/ohmyrust
 
-- 信号：59.4 分 · 4 stars
-- 链接：https://github.com/bigm4ngo/peekaboo
+- 信号：60.3 分 · 176 stars
+- 链接：https://github.com/agnogad/ohmyrust
 
-A private virtual display for coding agents on Linux: GUI apps, browsers and headed tests open hidden, and you can peek anytime. Works with any agent (Claude Code, Codex, …) and any desktop.
+AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
