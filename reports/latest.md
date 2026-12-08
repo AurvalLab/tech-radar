@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-07
+- 日期：2026-12-08
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. mrnote-ai/MRNote
+## 1. sarvarbekabdupattoyev/dictator-win
 
-- 信号：60.6 分 · 193 stars
-- 链接：https://github.com/mrnote-ai/MRNote
+- 信号：80.6 分 · 819 stars
+- 链接：https://github.com/sarvarbekabdupattoyev/dictator-win
 
-There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub).
+Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
 
-## 2. rickcrawford/agentpad
+## 2. ziui1008/agent-edge-bridge
 
-- 信号：60.5 分 · 5 stars
-- 链接：https://github.com/rickcrawford/agentpad
+- 信号：57.2 分 · 6 stars
+- 链接：https://github.com/ziui1008/agent-edge-bridge
 
-Live hardware deck for AI coding agents on Logitech MX Creative Console (Keypad + Dialpad). Monitor Claude Code, Codex, Antigravity, Gemini CLI & Cursor across 9 LCD keys, answer A-G prompts via MCP, and steer agents with physical dials.
+Zero-dependency local browser bridge (MCP Server + CLI + MV3 Extension) to control your real, logged-in Edge/Chrome browser.
 
-## 3. agnogad/ohmyrust
+## 3. ethanplusai/designtaste
 
-- 信号：60.3 分 · 176 stars
-- 链接：https://github.com/agnogad/ohmyrust
+- 信号：55.6 分 · 218 stars
+- 链接：https://github.com/ethanplusai/designtaste
 
-AI coding agent skill & zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting.
+Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.

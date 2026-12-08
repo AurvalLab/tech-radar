@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-08",
+  "generated_at": "2026-12-08T08:18:38.852046+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1482049523",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 80.6,
+      "stars": 819,
+      "points": 0,
+      "name": "sarvarbekabdupattoyev/dictator-win",
+      "title": "sarvarbekabdupattoyev/dictator-win",
+      "description": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "original_text": "Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.",
+      "display_line": "📈 [80.6分 ⭐819] sarvarbekabdupattoyev/dictator-win",
+      "url": "https://github.com/sarvarbekabdupattoyev/dictator-win"
+    },
+    {
+      "id": "repo:1487070686",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 57.2,
+      "stars": 6,
+      "points": 0,
+      "name": "ziui1008/agent-edge-bridge",
+      "title": "ziui1008/agent-edge-bridge",
+      "description": "Zero-dependency local browser bridge (MCP Server + CLI + MV3 Extension) to control your real, logged-in Edge/Chrome browser.",
+      "original_text": "Zero-dependency local browser bridge (MCP Server + CLI + MV3 Extension) to control your real, logged-in Edge/Chrome browser.",
+      "display_line": "🆕 [57.2分 ⭐6] ziui1008/agent-edge-bridge",
+      "url": "https://github.com/ziui1008/agent-edge-bridge"
+    },
+    {
+      "id": "repo:1481865329",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 55.6,
+      "stars": 218,
+      "points": 0,
+      "name": "ethanplusai/designtaste",
+      "title": "ethanplusai/designtaste",
+      "description": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "original_text": "Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.",
+      "display_line": "📈 [55.6分 ⭐218] ethanplusai/designtaste",
+      "url": "https://github.com/ethanplusai/designtaste"
+    }
+  ]
+}
