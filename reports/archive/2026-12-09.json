@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:43:55.596932+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1488294234",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 65.7,
+      "stars": 106,
+      "points": 0,
+      "name": "AIFansX/Antigravity-Chrome",
+      "title": "AIFansX/Antigravity-Chrome",
+      "description": "反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.",
+      "original_text": "反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.",
+      "display_line": "🆕 [65.7分 ⭐106] AIFansX/Antigravity-Chrome",
+      "url": "https://github.com/AIFansX/Antigravity-Chrome"
+    },
+    {
+      "id": "repo:1488826203",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.3,
+      "stars": 54,
+      "points": 0,
+      "name": "browser-use/ui-harness",
+      "title": "browser-use/ui-harness",
+      "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
+      "original_text": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
+      "display_line": "🆕 [56.3分 ⭐54] browser-use/ui-harness",
+      "url": "https://github.com/browser-use/ui-harness"
+    },
+    {
+      "id": "repo:1488541806",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.1,
+      "stars": 9,
+      "points": 0,
+      "name": "bubugx/lumo",
+      "title": "bubugx/lumo",
+      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "original_text": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
+      "display_line": "🆕 [56.1分 ⭐9] bubugx/lumo",
+      "url": "https://github.com/bubugx/lumo"
+    }
+  ]
+}

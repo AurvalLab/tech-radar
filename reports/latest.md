@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-08
+- 日期：2026-12-09
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. sarvarbekabdupattoyev/dictator-win
+## 1. AIFansX/Antigravity-Chrome
 
-- 信号：80.6 分 · 819 stars
-- 链接：https://github.com/sarvarbekabdupattoyev/dictator-win
+- 信号：65.7 分 · 106 stars
+- 链接：https://github.com/AIFansX/Antigravity-Chrome
 
-Open-source Hermes AI agent for Windows. Control apps, files and Chrome, run in isolated Docker, send tasks through Telegram, and explore Deep Memory in an interactive graph.
+反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.
 
-## 2. ziui1008/agent-edge-bridge
+## 2. browser-use/ui-harness
 
-- 信号：57.2 分 · 6 stars
-- 链接：https://github.com/ziui1008/agent-edge-bridge
+- 信号：56.3 分 · 54 stars
+- 链接：https://github.com/browser-use/ui-harness
 
-Zero-dependency local browser bridge (MCP Server + CLI + MV3 Extension) to control your real, logged-in Edge/Chrome browser.
+Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.
 
-## 3. ethanplusai/designtaste
+## 3. bubugx/lumo
 
-- 信号：55.6 分 · 218 stars
-- 链接：https://github.com/ethanplusai/designtaste
+- 信号：56.1 分 · 9 stars
+- 链接：https://github.com/bubugx/lumo
 
-Curated website design inspiration gallery, open zero-auth MCP server for AI agents, and shareable moodboard lists.
+Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署

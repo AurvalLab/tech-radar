@@ -329,7 +329,10 @@
     "repo:1485088641",
     "repo:1482049523",
     "repo:1487070686",
-    "repo:1481865329"
+    "repo:1481865329",
+    "repo:1488294234",
+    "repo:1488826203",
+    "repo:1488541806"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -661,7 +664,10 @@
     "https://github.com/agnogad/ohmyrust",
     "https://github.com/sarvarbekabdupattoyev/dictator-win",
     "https://github.com/ziui1008/agent-edge-bridge",
-    "https://github.com/ethanplusai/designtaste"
+    "https://github.com/ethanplusai/designtaste",
+    "https://github.com/AIFansX/Antigravity-Chrome",
+    "https://github.com/browser-use/ui-harness",
+    "https://github.com/bubugx/lumo"
   ],
-  "last_checked": "2026-12-08T08:18:38.853329+00:00"
+  "last_checked": "2026-12-09T07:43:55.597888+00:00"
 }
