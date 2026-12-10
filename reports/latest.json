@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-09",
-  "generated_at": "2026-12-09T07:43:55.596932+00:00",
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T11:20:21.440071+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1488294234",
+      "id": "repo:1490117530",
       "type": "new",
       "emoji": "🆕",
-      "score": 65.7,
-      "stars": 106,
+      "score": 74.4,
+      "stars": 18,
       "points": 0,
-      "name": "AIFansX/Antigravity-Chrome",
-      "title": "AIFansX/Antigravity-Chrome",
-      "description": "反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.",
-      "original_text": "反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.",
-      "display_line": "🆕 [65.7分 ⭐106] AIFansX/Antigravity-Chrome",
-      "url": "https://github.com/AIFansX/Antigravity-Chrome"
+      "name": "ailtonvivaz/trail",
+      "title": "ailtonvivaz/trail",
+      "description": "Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.",
+      "original_text": "Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.",
+      "display_line": "🆕 [74.4分 ⭐18] ailtonvivaz/trail",
+      "url": "https://github.com/ailtonvivaz/trail"
     },
     {
-      "id": "repo:1488826203",
+      "id": "repo:1489534672",
       "type": "new",
       "emoji": "🆕",
-      "score": 56.3,
-      "stars": 54,
+      "score": 61.4,
+      "stars": 13,
       "points": 0,
-      "name": "browser-use/ui-harness",
-      "title": "browser-use/ui-harness",
-      "description": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "original_text": "Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.",
-      "display_line": "🆕 [56.3分 ⭐54] browser-use/ui-harness",
-      "url": "https://github.com/browser-use/ui-harness"
+      "name": "mylesndavid/openuse",
+      "title": "mylesndavid/openuse",
+      "description": "Computer use for any agent, anywhere. Free and open source.",
+      "original_text": "Computer use for any agent, anywhere. Free and open source.",
+      "display_line": "🆕 [61.4分 ⭐13] mylesndavid/openuse",
+      "url": "https://github.com/mylesndavid/openuse"
     },
     {
-      "id": "repo:1488541806",
+      "id": "repo:1489850156",
       "type": "new",
       "emoji": "🆕",
-      "score": 56.1,
-      "stars": 9,
+      "score": 56.9,
+      "stars": 1062,
       "points": 0,
-      "name": "bubugx/lumo",
-      "title": "bubugx/lumo",
-      "description": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "original_text": "Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署",
-      "display_line": "🆕 [56.1分 ⭐9] bubugx/lumo",
-      "url": "https://github.com/bubugx/lumo"
+      "name": "Misakago/langcore-live2d-studio",
+      "title": "Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "original_text": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "display_line": "🆕 [56.9分 ⭐1062] Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
     }
   ]
 }

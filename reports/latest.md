@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-09
+- 日期：2026-12-10
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. AIFansX/Antigravity-Chrome
+## 1. ailtonvivaz/trail
 
-- 信号：65.7 分 · 106 stars
-- 链接：https://github.com/AIFansX/Antigravity-Chrome
+- 信号：74.4 分 · 18 stars
+- 链接：https://github.com/ailtonvivaz/trail
 
-反重力Chrome浏览器自动化控制 · Zero-dependency, zero-debugger Chrome MV3 MCP bridge for Antigravity, Gemini & Codex — reuse your signed-in Chrome with token-saving workflows, purple Antigravity Tab Group, payment guardrails & Esc kill switch.
+Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.
 
-## 2. browser-use/ui-harness
+## 2. mylesndavid/openuse
 
-- 信号：56.3 分 · 54 stars
-- 链接：https://github.com/browser-use/ui-harness
+- 信号：61.4 分 · 13 stars
+- 链接：https://github.com/mylesndavid/openuse
 
-Give your agent your browser and your whole Mac: Chrome and native apps over MCP. The successor to browser-harness, in Go.
+Computer use for any agent, anywhere. Free and open source.
 
-## 3. bubugx/lumo
+## 3. Misakago/langcore-live2d-studio
 
-- 信号：56.1 分 · 9 stars
-- 链接：https://github.com/bubugx/lumo
+- 信号：56.9 分 · 1062 stars
+- 链接：https://github.com/Misakago/langcore-live2d-studio
 
-Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署
+Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)

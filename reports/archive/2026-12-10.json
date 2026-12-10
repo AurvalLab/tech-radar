@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-10",
+  "generated_at": "2026-12-10T11:20:21.440071+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1490117530",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 74.4,
+      "stars": 18,
+      "points": 0,
+      "name": "ailtonvivaz/trail",
+      "title": "ailtonvivaz/trail",
+      "description": "Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.",
+      "original_text": "Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.",
+      "display_line": "🆕 [74.4分 ⭐18] ailtonvivaz/trail",
+      "url": "https://github.com/ailtonvivaz/trail"
+    },
+    {
+      "id": "repo:1489534672",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 61.4,
+      "stars": 13,
+      "points": 0,
+      "name": "mylesndavid/openuse",
+      "title": "mylesndavid/openuse",
+      "description": "Computer use for any agent, anywhere. Free and open source.",
+      "original_text": "Computer use for any agent, anywhere. Free and open source.",
+      "display_line": "🆕 [61.4分 ⭐13] mylesndavid/openuse",
+      "url": "https://github.com/mylesndavid/openuse"
+    },
+    {
+      "id": "repo:1489850156",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.9,
+      "stars": 1062,
+      "points": 0,
+      "name": "Misakago/langcore-live2d-studio",
+      "title": "Misakago/langcore-live2d-studio",
+      "description": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "original_text": "Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)",
+      "display_line": "🆕 [56.9分 ⭐1062] Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    }
+  ]
+}
