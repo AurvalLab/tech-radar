@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-10
+- 日期：2026-12-11
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. ailtonvivaz/trail
+## 1. CentipedeIntrigue/opencode-coding-agent-toolkit
 
-- 信号：74.4 分 · 18 stars
-- 链接：https://github.com/ailtonvivaz/trail
+- 信号：77.4 分 · 17 stars
+- 链接：https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit
 
-Mac app, CLI and MCP server to see, drive and inspect iOS Simulators, Android emulators and real iPhones and Android phones, for you and your AI agent. Real VoiceOver and TalkBack.
+OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.
 
-## 2. mylesndavid/openuse
+## 2. Obed0101/tureen
 
-- 信号：61.4 分 · 13 stars
-- 链接：https://github.com/mylesndavid/openuse
+- 信号：59.2 分 · 2 stars
+- 链接：https://github.com/Obed0101/tureen
 
-Computer use for any agent, anywhere. Free and open source.
+Desktop and mobile apps with web technologies on the system WebView, with a prebuilt signed runtime and an agent-ready dev loop.
 
-## 3. Misakago/langcore-live2d-studio
+## 3. defmlr/acx
 
-- 信号：56.9 分 · 1062 stars
-- 链接：https://github.com/Misakago/langcore-live2d-studio
+- 信号：56.6 分 · 4 stars
+- 链接：https://github.com/defmlr/acx
 
-Zero-SDK WebGL2 Live2D Studio for LangCore (47-part Nano Banana 3 rig, Physics3, local ARKit 52 privacy face tracking, 5-language desktop & mobile UI + Agent Skill)
+In-memory local I/O (file, search, edit, exec) MCP server for coding agents.

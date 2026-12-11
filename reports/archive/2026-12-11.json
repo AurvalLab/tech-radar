@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-11",
+  "generated_at": "2026-12-11T12:08:09.420438+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1491595564",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 77.4,
+      "stars": 17,
+      "points": 0,
+      "name": "CentipedeIntrigue/opencode-coding-agent-toolkit",
+      "title": "CentipedeIntrigue/opencode-coding-agent-toolkit",
+      "description": "OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.",
+      "original_text": "OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.",
+      "display_line": "🆕 [77.4分 ⭐17] CentipedeIntrigue/opencode-coding-agent-toolkit",
+      "url": "https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit"
+    },
+    {
+      "id": "repo:1491800975",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 59.2,
+      "stars": 2,
+      "points": 0,
+      "name": "Obed0101/tureen",
+      "title": "Obed0101/tureen",
+      "description": "Desktop and mobile apps with web technologies on the system WebView, with a prebuilt signed runtime and an agent-ready dev loop.",
+      "original_text": "Desktop and mobile apps with web technologies on the system WebView, with a prebuilt signed runtime and an agent-ready dev loop.",
+      "display_line": "🆕 [59.2分 ⭐2] Obed0101/tureen",
+      "url": "https://github.com/Obed0101/tureen"
+    },
+    {
+      "id": "repo:1491858253",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.6,
+      "stars": 4,
+      "points": 0,
+      "name": "defmlr/acx",
+      "title": "defmlr/acx",
+      "description": "In-memory local I/O (file, search, edit, exec) MCP server for coding agents.",
+      "original_text": "In-memory local I/O (file, search, edit, exec) MCP server for coding agents.",
+      "display_line": "🆕 [56.6分 ⭐4] defmlr/acx",
+      "url": "https://github.com/defmlr/acx"
+    }
+  ]
+}

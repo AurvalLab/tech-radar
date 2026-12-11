@@ -335,7 +335,10 @@
     "repo:1488541806",
     "repo:1490117530",
     "repo:1489534672",
-    "repo:1489850156"
+    "repo:1489850156",
+    "repo:1491595564",
+    "repo:1491800975",
+    "repo:1491858253"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -673,7 +676,10 @@
     "https://github.com/bubugx/lumo",
     "https://github.com/ailtonvivaz/trail",
     "https://github.com/mylesndavid/openuse",
-    "https://github.com/Misakago/langcore-live2d-studio"
+    "https://github.com/Misakago/langcore-live2d-studio",
+    "https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit",
+    "https://github.com/Obed0101/tureen",
+    "https://github.com/defmlr/acx"
   ],
-  "last_checked": "2026-12-10T11:20:21.441233+00:00"
+  "last_checked": "2026-12-11T12:08:09.421471+00:00"
 }
