@@ -338,7 +338,10 @@
     "repo:1489850156",
     "repo:1491595564",
     "repo:1491800975",
-    "repo:1491858253"
+    "repo:1491858253",
+    "repo:1486428561",
+    "repo:1493205784",
+    "repo:1490907058"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -679,7 +682,10 @@
     "https://github.com/Misakago/langcore-live2d-studio",
     "https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit",
     "https://github.com/Obed0101/tureen",
-    "https://github.com/defmlr/acx"
+    "https://github.com/defmlr/acx",
+    "https://github.com/Justin-sky/experience-engine-skill",
+    "https://github.com/51bodila/awesome-chatgpt-trading",
+    "https://github.com/Jonnyhlkw/muse-xkit"
   ],
-  "last_checked": "2026-12-11T12:08:09.421471+00:00"
+  "last_checked": "2026-12-12T12:21:16.864228+00:00"
 }

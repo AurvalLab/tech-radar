@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-11
+- 日期：2026-12-12
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. CentipedeIntrigue/opencode-coding-agent-toolkit
+## 1. Justin-sky/experience-engine-skill
 
-- 信号：77.4 分 · 17 stars
-- 链接：https://github.com/CentipedeIntrigue/opencode-coding-agent-toolkit
+- 信号：56.0 分 · 214 stars
+- 链接：https://github.com/Justin-sky/experience-engine-skill
 
-OpenCode Coding Agent Toolkit refers to an MIT-licensed, provider-agnostic AI coding agent—spanning a TUI/CLI, desktop app, IDE integration, SDK, MCP servers, and custom plugins—that runs local or cloud LLMs with LSP diagnostics, Git rollbacks, and multi-session workflows.
+The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.
 
-## 2. Obed0101/tureen
+## 2. 51bodila/awesome-chatgpt-trading
 
-- 信号：59.2 分 · 2 stars
-- 链接：https://github.com/Obed0101/tureen
+- 信号：55.7 分 · 588 stars
+- 链接：https://github.com/51bodila/awesome-chatgpt-trading
 
-Desktop and mobile apps with web technologies on the system WebView, with a prebuilt signed runtime and an agent-ready dev loop.
+Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.
 
-## 3. defmlr/acx
+## 3. Jonnyhlkw/muse-xkit
 
-- 信号：56.6 分 · 4 stars
-- 链接：https://github.com/defmlr/acx
+- 信号：54.9 分 · 311 stars
+- 链接：https://github.com/Jonnyhlkw/muse-xkit
 
-In-memory local I/O (file, search, edit, exec) MCP server for coding agents.
+Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.

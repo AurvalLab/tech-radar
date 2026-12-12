@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-12",
+  "generated_at": "2026-12-12T12:21:16.863167+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1486428561",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 56.0,
+      "stars": 214,
+      "points": 0,
+      "name": "Justin-sky/experience-engine-skill",
+      "title": "Justin-sky/experience-engine-skill",
+      "description": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
+      "original_text": "The Game Design Constitution for AI Agents in the Post-Game-Dev Era — distilled from Designing Games (《体验引擎》). One-line install for Claude Code, Cursor, Codex, Antigravity & 40+ agents.",
+      "display_line": "📈 [56.0分 ⭐214] Justin-sky/experience-engine-skill",
+      "url": "https://github.com/Justin-sky/experience-engine-skill"
+    },
+    {
+      "id": "repo:1493205784",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 55.7,
+      "stars": 588,
+      "points": 0,
+      "name": "51bodila/awesome-chatgpt-trading",
+      "title": "51bodila/awesome-chatgpt-trading",
+      "description": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "original_text": "Two paths in one repo: learn quant trading from zero, or trade now with a team of AI trading agents (Vibe-Trading, TradingAgents, OpenAI Agents SDK) and GPT-6.3 Astra as the brain. Backtests, a bull vs bear committee, paper and live trading on Alpaca. Works with ChatGPT and Codex.",
+      "display_line": "📈 [55.7分 ⭐588] 51bodila/awesome-chatgpt-trading",
+      "url": "https://github.com/51bodila/awesome-chatgpt-trading"
+    },
+    {
+      "id": "repo:1490907058",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 54.9,
+      "stars": 311,
+      "points": 0,
+      "name": "Jonnyhlkw/muse-xkit",
+      "title": "Jonnyhlkw/muse-xkit",
+      "description": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "original_text": "Free, login-free X toolkit for AI agents: read posts & comments, search X in 5 languages, track trends & hot lists. No API key, no cookies — Python stdlib only.",
+      "display_line": "📈 [54.9分 ⭐311] Jonnyhlkw/muse-xkit",
+      "url": "https://github.com/Jonnyhlkw/muse-xkit"
+    }
+  ]
+}
