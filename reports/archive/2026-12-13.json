@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-13",
+  "generated_at": "2026-12-13T10:03:33.705466+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1493713699",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 71.4,
+      "stars": 203,
+      "points": 0,
+      "name": "xsser/agx",
+      "title": "xsser/agx",
+      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "original_text": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
+      "display_line": "📈 [71.4分 ⭐203] xsser/agx",
+      "url": "https://github.com/xsser/agx"
+    },
+    {
+      "id": "repo:1488610675",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 58.3,
+      "stars": 341,
+      "points": 0,
+      "name": "anomalyco/baku",
+      "title": "anomalyco/baku",
+      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "original_text": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
+      "display_line": "📈 [58.3分 ⭐341] anomalyco/baku",
+      "url": "https://github.com/anomalyco/baku"
+    },
+    {
+      "id": "repo:1486824926",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 56.5,
+      "stars": 159,
+      "points": 0,
+      "name": "mirabase/mirabase",
+      "title": "mirabase/mirabase",
+      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "original_text": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
+      "display_line": "📈 [56.5分 ⭐159] mirabase/mirabase",
+      "url": "https://github.com/mirabase/mirabase"
+    }
+  ]
+}
