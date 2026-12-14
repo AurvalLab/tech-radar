@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-13",
-  "generated_at": "2026-12-13T10:03:33.705466+00:00",
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:51:03.162948+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1493713699",
+      "id": "repo:1493468849",
       "type": "trend",
       "emoji": "📈",
-      "score": 71.4,
-      "stars": 203,
+      "score": 59.9,
+      "stars": 740,
       "points": 0,
-      "name": "xsser/agx",
-      "title": "xsser/agx",
-      "description": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "original_text": "2x your Antigravity & Gemini quota — Bridge Gemini Web Agent (4 Carbon Deep Think) into Antigravity Subagents, Tailscale HTTPS MCP, Vertex AI SDK & Terminal TUI.",
-      "display_line": "📈 [71.4分 ⭐203] xsser/agx",
-      "url": "https://github.com/xsser/agx"
+      "name": "hejingzhouai/geminidock",
+      "title": "hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "original_text": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "display_line": "📈 [59.9分 ⭐740] hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock"
     },
     {
-      "id": "repo:1488610675",
+      "id": "repo:1491887366",
       "type": "trend",
       "emoji": "📈",
-      "score": 58.3,
-      "stars": 341,
+      "score": 55.2,
+      "stars": 591,
       "points": 0,
-      "name": "anomalyco/baku",
-      "title": "anomalyco/baku",
-      "description": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-      "original_text": "Agent-first headless Blender: warm daemon, CLI + MCP, the bpy API in JavaScript (Psychoscript, no Python)",
-      "display_line": "📈 [58.3分 ⭐341] anomalyco/baku",
-      "url": "https://github.com/anomalyco/baku"
+      "name": "O2eg/prompt-and-agent-engineering",
+      "title": "O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "original_text": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "display_line": "📈 [55.2分 ⭐591] O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering"
     },
     {
-      "id": "repo:1486824926",
+      "id": "repo:1488161652",
       "type": "trend",
       "emoji": "📈",
-      "score": 56.5,
-      "stars": 159,
+      "score": 53.6,
+      "stars": 972,
       "points": 0,
-      "name": "mirabase/mirabase",
-      "title": "mirabase/mirabase",
-      "description": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "original_text": "Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context.",
-      "display_line": "📈 [56.5分 ⭐159] mirabase/mirabase",
-      "url": "https://github.com/mirabase/mirabase"
+      "name": "mikutyan4/P-Accept",
+      "title": "mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "original_text": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "display_line": "📈 [53.6分 ⭐972] mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept"
     }
   ]
 }

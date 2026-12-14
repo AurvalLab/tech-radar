@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-14",
+  "generated_at": "2026-12-14T10:51:03.162948+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1493468849",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 59.9,
+      "stars": 740,
+      "points": 0,
+      "name": "hejingzhouai/geminidock",
+      "title": "hejingzhouai/geminidock",
+      "description": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "original_text": "GeminiDock：把 macOS 本机 Gemini.app（任务模式）变成纯后台、零弹窗的 CLI 与 MCP 子代理，供 Antigravity / Codex / Claude Code / Cursor 直接调用 | Turn macOS Gemini.app into a zero-popup background subagent via MCP & CLI",
+      "display_line": "📈 [59.9分 ⭐740] hejingzhouai/geminidock",
+      "url": "https://github.com/hejingzhouai/geminidock"
+    },
+    {
+      "id": "repo:1491887366",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 55.2,
+      "stars": 591,
+      "points": 0,
+      "name": "O2eg/prompt-and-agent-engineering",
+      "title": "O2eg/prompt-and-agent-engineering",
+      "description": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "original_text": "A practical guide to prompt engineering and agentic software development, from writing and evaluating prompts to guiding coding agents with specs, project instructions, and code review.",
+      "display_line": "📈 [55.2分 ⭐591] O2eg/prompt-and-agent-engineering",
+      "url": "https://github.com/O2eg/prompt-and-agent-engineering"
+    },
+    {
+      "id": "repo:1488161652",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 53.6,
+      "stars": 972,
+      "points": 0,
+      "name": "mikutyan4/P-Accept",
+      "title": "mikutyan4/P-Accept",
+      "description": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "original_text": "Calibrated paper acceptance probability & positioning for top AI conferences (ICLR, NeurIPS, ICML) with zero-shot transfer to architecture venues — blind peer-anchored ranking, local Web GUI, and Codex/Claude/Gemini Agent Skill.",
+      "display_line": "📈 [53.6分 ⭐972] mikutyan4/P-Accept",
+      "url": "https://github.com/mikutyan4/P-Accept"
+    }
+  ]
+}

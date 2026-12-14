@@ -344,7 +344,10 @@
     "repo:1490907058",
     "repo:1493713699",
     "repo:1488610675",
-    "repo:1486824926"
+    "repo:1486824926",
+    "repo:1493468849",
+    "repo:1491887366",
+    "repo:1488161652"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -691,7 +694,10 @@
     "https://github.com/Jonnyhlkw/muse-xkit",
     "https://github.com/xsser/agx",
     "https://github.com/anomalyco/baku",
-    "https://github.com/mirabase/mirabase"
+    "https://github.com/mirabase/mirabase",
+    "https://github.com/hejingzhouai/geminidock",
+    "https://github.com/O2eg/prompt-and-agent-engineering",
+    "https://github.com/mikutyan4/P-Accept"
   ],
-  "last_checked": "2026-12-13T10:03:33.706466+00:00"
+  "last_checked": "2026-12-14T10:51:03.164310+00:00"
 }
