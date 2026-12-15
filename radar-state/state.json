@@ -347,7 +347,10 @@
     "repo:1486824926",
     "repo:1493468849",
     "repo:1491887366",
-    "repo:1488161652"
+    "repo:1488161652",
+    "repo:1497116370",
+    "repo:1496074681",
+    "repo:1497571407"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -697,7 +700,10 @@
     "https://github.com/mirabase/mirabase",
     "https://github.com/hejingzhouai/geminidock",
     "https://github.com/O2eg/prompt-and-agent-engineering",
-    "https://github.com/mikutyan4/P-Accept"
+    "https://github.com/mikutyan4/P-Accept",
+    "https://github.com/EschatiaLabs/localdive",
+    "https://github.com/huizhi-ai/Auto-Agent-Monitor",
+    "https://github.com/lymvista/DeskDive"
   ],
-  "last_checked": "2026-12-14T10:51:03.164310+00:00"
+  "last_checked": "2026-12-15T16:52:12.656654+00:00"
 }
