@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-16
+- 日期：2026-12-17
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. ThinkFlowLab/openSkydive
+## 1. walidboulanouar/freefall
 
-- 信号：68.3 分 · 18 stars
-- 链接：https://github.com/ThinkFlowLab/openSkydive
+- 信号：71.7 分 · 19546 stars
+- 链接：https://github.com/walidboulanouar/freefall
 
-Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.
+The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 
-## 2. SakanaAI/SakanaCode
+## 2. ZSeven-W/craft-flow
 
-- 信号：64.1 分 · 213 stars
-- 链接：https://github.com/SakanaAI/SakanaCode
+- 信号：65.0 分 · 267 stars
+- 链接：https://github.com/ZSeven-W/craft-flow
 
-Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.
+AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
 
-## 3. akari-sora/xiaomi-router-cli
+## 3. elreco/opendive
 
-- 信号：61.4 分 · 6 stars
-- 链接：https://github.com/akari-sora/xiaomi-router-cli
+- 信号：57.7 分 · 17 stars
+- 链接：https://github.com/elreco/opendive
 
-xiaomi-router: run your Xiaomi (MiWiFi) router from the terminal or an AI agent (CLI + MCP server): status, mesh, devices, Wi-Fi, port forwarding, DHCP, UPnP, every change planned, confirmed and read back; plus network identification. Mirror; canonical repo and issues: gitlab.com/aa22396584/xiaomi-router-cli
+Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.

@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-16",
-  "generated_at": "2026-12-16T10:13:31.920289+00:00",
+  "report_date": "2026-12-17",
+  "generated_at": "2026-12-17T03:19:49.093985+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1498392613",
-      "type": "new",
-      "emoji": "🆕",
-      "score": 68.3,
-      "stars": 18,
-      "points": 0,
-      "name": "ThinkFlowLab/openSkydive",
-      "title": "ThinkFlowLab/openSkydive",
-      "description": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
-      "original_text": "Open-source alternative to OpenAI Skydive. Control your desktop by voice, text or MCP with any model. macOS, Windows and Linux.",
-      "display_line": "🆕 [68.3分 ⭐18] ThinkFlowLab/openSkydive",
-      "url": "https://github.com/ThinkFlowLab/openSkydive"
-    },
-    {
-      "id": "repo:1490772976",
+      "id": "repo:1497050842",
       "type": "trend",
       "emoji": "📈",
-      "score": 64.1,
-      "stars": 213,
+      "score": 71.7,
+      "stars": 19546,
       "points": 0,
-      "name": "SakanaAI/SakanaCode",
-      "title": "SakanaAI/SakanaCode",
-      "description": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
-      "original_text": "Sakana Code: An open-source, extensible coding agent from Sakana AI. It includes Sakana Code CLI, a frontend-agnostic Rust core, and plugin SDKs.",
-      "display_line": "📈 [64.1分 ⭐213] SakanaAI/SakanaCode",
-      "url": "https://github.com/SakanaAI/SakanaCode"
+      "name": "walidboulanouar/freefall",
+      "title": "walidboulanouar/freefall",
+      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "original_text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+      "display_line": "📈 [71.7分 ⭐19546] walidboulanouar/freefall",
+      "url": "https://github.com/walidboulanouar/freefall"
     },
     {
-      "id": "repo:1497209373",
+      "id": "repo:1496050093",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 65.0,
+      "stars": 267,
+      "points": 0,
+      "name": "ZSeven-W/craft-flow",
+      "title": "ZSeven-W/craft-flow",
+      "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+      "original_text": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
+      "display_line": "📈 [65.0分 ⭐267] ZSeven-W/craft-flow",
+      "url": "https://github.com/ZSeven-W/craft-flow"
+    },
+    {
+      "id": "repo:1499141434",
       "type": "new",
       "emoji": "🆕",
-      "score": 61.4,
-      "stars": 6,
+      "score": 57.7,
+      "stars": 17,
       "points": 0,
-      "name": "akari-sora/xiaomi-router-cli",
-      "title": "akari-sora/xiaomi-router-cli",
-      "description": "xiaomi-router: run your Xiaomi (MiWiFi) router from the terminal or an AI agent (CLI + MCP server): status, mesh, devices, Wi-Fi, port forwarding, DHCP, UPnP, every change planned, confirmed and read back; plus network identification. Mirror; canonical repo and issues: gitlab.com/aa22396584/xiaomi-router-cli",
-      "original_text": "xiaomi-router: run your Xiaomi (MiWiFi) router from the terminal or an AI agent (CLI + MCP server): status, mesh, devices, Wi-Fi, port forwarding, DHCP, UPnP, every change planned, confirmed and read back; plus network identification. Mirror; canonical repo and issues: gitlab.com/aa22396584/xiaomi-router-cli",
-      "display_line": "🆕 [61.4分 ⭐6] akari-sora/xiaomi-router-cli",
-      "url": "https://github.com/akari-sora/xiaomi-router-cli"
+      "name": "elreco/opendive",
+      "title": "elreco/opendive",
+      "description": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
+      "original_text": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
+      "display_line": "🆕 [57.7分 ⭐17] elreco/opendive",
+      "url": "https://github.com/elreco/opendive"
     }
   ]
 }
