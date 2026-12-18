@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-17",
-  "generated_at": "2026-12-17T03:19:49.093985+00:00",
+  "report_date": "2026-12-18",
+  "generated_at": "2026-12-18T02:29:28.590376+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1497050842",
-      "type": "trend",
-      "emoji": "📈",
-      "score": 71.7,
-      "stars": 19546,
-      "points": 0,
-      "name": "walidboulanouar/freefall",
-      "title": "walidboulanouar/freefall",
-      "description": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "original_text": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
-      "display_line": "📈 [71.7分 ⭐19546] walidboulanouar/freefall",
-      "url": "https://github.com/walidboulanouar/freefall"
-    },
-    {
-      "id": "repo:1496050093",
-      "type": "trend",
-      "emoji": "📈",
-      "score": 65.0,
-      "stars": 267,
-      "points": 0,
-      "name": "ZSeven-W/craft-flow",
-      "title": "ZSeven-W/craft-flow",
-      "description": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
-      "original_text": "AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.",
-      "display_line": "📈 [65.0分 ⭐267] ZSeven-W/craft-flow",
-      "url": "https://github.com/ZSeven-W/craft-flow"
-    },
-    {
-      "id": "repo:1499141434",
+      "id": "repo:1500150563",
       "type": "new",
       "emoji": "🆕",
-      "score": 57.7,
-      "stars": 17,
+      "score": 63.1,
+      "stars": 172,
       "points": 0,
-      "name": "elreco/opendive",
-      "title": "elreco/opendive",
-      "description": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
-      "original_text": "Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.",
-      "display_line": "🆕 [57.7分 ⭐17] elreco/opendive",
-      "url": "https://github.com/elreco/opendive"
+      "name": "web-casa/divemakeup",
+      "title": "web-casa/divemakeup",
+      "description": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
+      "original_text": "Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)",
+      "display_line": "🆕 [63.1分 ⭐172] web-casa/divemakeup",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "id": "repo:1499377149",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 57.9,
+      "stars": 233,
+      "points": 0,
+      "name": "xuliang2024/lowb",
+      "title": "xuliang2024/lowb",
+      "description": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "original_text": "AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.",
+      "display_line": "📈 [57.9分 ⭐233] xuliang2024/lowb",
+      "url": "https://github.com/xuliang2024/lowb"
+    },
+    {
+      "id": "repo:1496612577",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 57.5,
+      "stars": 1091,
+      "points": 0,
+      "name": "nexu-io/opentv",
+      "title": "nexu-io/opentv",
+      "description": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "original_text": "🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.",
+      "display_line": "📈 [57.5分 ⭐1091] nexu-io/opentv",
+      "url": "https://github.com/nexu-io/opentv"
     }
   ]
 }

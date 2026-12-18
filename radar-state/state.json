@@ -356,7 +356,10 @@
     "repo:1497209373",
     "repo:1497050842",
     "repo:1496050093",
-    "repo:1499141434"
+    "repo:1499141434",
+    "repo:1500150563",
+    "repo:1499377149",
+    "repo:1496612577"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -715,7 +718,10 @@
     "https://github.com/akari-sora/xiaomi-router-cli",
     "https://github.com/walidboulanouar/freefall",
     "https://github.com/ZSeven-W/craft-flow",
-    "https://github.com/elreco/opendive"
+    "https://github.com/elreco/opendive",
+    "https://github.com/web-casa/divemakeup",
+    "https://github.com/xuliang2024/lowb",
+    "https://github.com/nexu-io/opentv"
   ],
-  "last_checked": "2026-12-17T03:19:49.094869+00:00"
+  "last_checked": "2026-12-18T02:29:28.591701+00:00"
 }

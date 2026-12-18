@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-17
+- 日期：2026-12-18
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. walidboulanouar/freefall
+## 1. web-casa/divemakeup
 
-- 信号：71.7 分 · 19546 stars
-- 链接：https://github.com/walidboulanouar/freefall
+- 信号：63.1 分 · 172 stars
+- 链接：https://github.com/web-casa/divemakeup
 
-The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
+Open-source, cross-platform Skydive alternative — 100% Go + MyGo Native GPU real-time visual desktop tutor & controllable AI Computer Use Agent Harness (macOS 14+, Windows, Linux)
 
-## 2. ZSeven-W/craft-flow
+## 2. xuliang2024/lowb
 
-- 信号：65.0 分 · 267 stars
-- 链接：https://github.com/ZSeven-W/craft-flow
+- 信号：57.9 分 · 233 stars
+- 链接：https://github.com/xuliang2024/lowb
 
-AI-native creative studio for Google Antigravity. Use your Google Flow credits to generate images and videos without an API key or Chrome extension. Edit layers, SVG text and timelines locally. Lyria 4 music is in preview.
+AI 订阅卡网比价、自助小店行情与 API 中转站监控雷达（lowb.cc）：聚合 1,400+ 卡网/发卡站 39,500+ 商品报价，对比 ChatGPT Plus/Pro、Claude、Gemini、Grok、Cursor 有货最低价、90 天价格历史与 170+ API 中转站可用率，内置 AI Agent 采购 CLI。AI subscription & API relay price comparison tracker.
 
-## 3. elreco/opendive
+## 3. nexu-io/opentv
 
-- 信号：57.7 分 · 17 stars
-- 链接：https://github.com/elreco/opendive
+- 信号：57.5 分 · 1091 stars
+- 链接：https://github.com/nexu-io/opentv
 
-Open-source alternative to OpenAI Skydive for Windows, macOS and Linux. Control apps by voice or text with ChatGPT, Gemini Live or offline Ollama and Whisper.
+🎬 Open-source Higgsfield & LibTV alternative — 200+ viral short drama & motion comic templates with 1-click remixable workflows. 🤖 Built for 20+ coding agents (Claude Code, Codex, DeepSeek) with $0 local & 1/10-cost models. 🌍 Ship 1M-view & $100K dramas on ReelShort, DramaBox, ShortMax, PineDrama, 红果 & TikTok.
