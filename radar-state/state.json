@@ -359,7 +359,10 @@
     "repo:1499141434",
     "repo:1500150563",
     "repo:1499377149",
-    "repo:1496612577"
+    "repo:1496612577",
+    "repo:1496357476",
+    "repo:1501899584",
+    "repo:1502348557"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -721,7 +724,10 @@
     "https://github.com/elreco/opendive",
     "https://github.com/web-casa/divemakeup",
     "https://github.com/xuliang2024/lowb",
-    "https://github.com/nexu-io/opentv"
+    "https://github.com/nexu-io/opentv",
+    "https://github.com/rustyardorg/rustyard",
+    "https://github.com/VishalRaut2106/mitra",
+    "https://github.com/AgriciDaniel/clipnic"
   ],
-  "last_checked": "2026-12-18T02:29:28.591701+00:00"
+  "last_checked": "2026-12-19T02:19:29.117164+00:00"
 }

@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-19",
+  "generated_at": "2026-12-19T02:19:29.115977+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1496357476",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 82.1,
+      "stars": 409,
+      "points": 0,
+      "name": "rustyardorg/rustyard",
+      "title": "rustyardorg/rustyard",
+      "description": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "original_text": "Free, open-source app store and package manager for Rust apps. Includes an MCP server for AI agents, a REST API and an open registry.",
+      "display_line": "📈 [82.1分 ⭐409] rustyardorg/rustyard",
+      "url": "https://github.com/rustyardorg/rustyard"
+    },
+    {
+      "id": "repo:1501899584",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 63.3,
+      "stars": 9,
+      "points": 0,
+      "name": "VishalRaut2106/mitra",
+      "title": "VishalRaut2106/mitra",
+      "description": "Open-source alternative to OpenAI Skydive for Windows, macOS & Linux. Control your screen by voice in English, Hindi & Hinglish with local models, Gemini Live, or OpenAI.",
+      "original_text": "Open-source alternative to OpenAI Skydive for Windows, macOS & Linux. Control your screen by voice in English, Hindi & Hinglish with local models, Gemini Live, or OpenAI.",
+      "display_line": "🆕 [63.3分 ⭐9] VishalRaut2106/mitra",
+      "url": "https://github.com/VishalRaut2106/mitra"
+    },
+    {
+      "id": "repo:1502348557",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.7,
+      "stars": 6,
+      "points": 0,
+      "name": "AgriciDaniel/clipnic",
+      "title": "AgriciDaniel/clipnic",
+      "description": "Open-source AI video editor you direct in plain words. A team of AI agents plans shots, edits by transcript, removes silences, adds captions and masters audio. Local-first desktop app with an MCP server for Claude Code, Codex and Gemini.",
+      "original_text": "Open-source AI video editor you direct in plain words. A team of AI agents plans shots, edits by transcript, removes silences, adds captions and masters audio. Local-first desktop app with an MCP server for Claude Code, Codex and Gemini.",
+      "display_line": "🆕 [60.7分 ⭐6] AgriciDaniel/clipnic",
+      "url": "https://github.com/AgriciDaniel/clipnic"
+    }
+  ]
+}
