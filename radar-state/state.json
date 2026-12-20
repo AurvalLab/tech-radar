@@ -362,7 +362,11 @@
     "repo:1496612577",
     "repo:1496357476",
     "repo:1501899584",
-    "repo:1502348557"
+    "repo:1502348557",
+    "repo:1503384240",
+    "repo:1503403119",
+    "repo:1503183484",
+    "repo:1502947230"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -727,7 +731,11 @@
     "https://github.com/nexu-io/opentv",
     "https://github.com/rustyardorg/rustyard",
     "https://github.com/VishalRaut2106/mitra",
-    "https://github.com/AgriciDaniel/clipnic"
+    "https://github.com/AgriciDaniel/clipnic",
+    "https://github.com/crocs/redhand",
+    "https://github.com/hehee9/codex-io",
+    "https://github.com/HosniBelfeki/actilo",
+    "https://github.com/Carlox2777/desktop-control-mcp"
   ],
-  "last_checked": "2026-12-19T02:19:29.117164+00:00"
+  "last_checked": "2026-12-20T01:59:45.063020+00:00"
 }

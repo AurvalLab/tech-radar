@@ -1,0 +1,63 @@
+{
+  "report_date": "2026-12-20",
+  "generated_at": "2026-12-20T01:59:45.061615+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1503384240",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 72.8,
+      "stars": 23,
+      "points": 0,
+      "name": "crocs/redhand",
+      "title": "crocs/redhand",
+      "description": "Catch AI coding agents weakening tests before they say “Done”. Local Stop hooks, CLI and MCP for Claude Code, Codex, Cursor and Antigravity. Zero runtime dependencies.",
+      "original_text": "Catch AI coding agents weakening tests before they say “Done”. Local Stop hooks, CLI and MCP for Claude Code, Codex, Cursor and Antigravity. Zero runtime dependencies.",
+      "display_line": "🆕 [72.8分 ⭐23] crocs/redhand",
+      "url": "https://github.com/crocs/redhand"
+    },
+    {
+      "id": "repo:1503403119",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 65.7,
+      "stars": 17,
+      "points": 0,
+      "name": "hehee9/codex-io",
+      "title": "hehee9/codex-io",
+      "description": "Faster alternatives to Codex’s built-in tools for Windows and Chrome. / Codex 내장 도구보다 빠르게 Windows 앱과 Chrome을 제어하는 로컬 MCP 서버입니다.",
+      "original_text": "Faster alternatives to Codex’s built-in tools for Windows and Chrome. / Codex 내장 도구보다 빠르게 Windows 앱과 Chrome을 제어하는 로컬 MCP 서버입니다.",
+      "display_line": "🆕 [65.7分 ⭐17] hehee9/codex-io",
+      "url": "https://github.com/hehee9/codex-io"
+    },
+    {
+      "id": "repo:1503183484",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.6,
+      "stars": 4,
+      "points": 0,
+      "name": "HosniBelfeki/actilo",
+      "title": "HosniBelfeki/actilo",
+      "description": "Talk to your PC. It does the work. An open-source alternative to OpenAI Skydive and other computer-use agents: one 5 MB Go binary, any model, Windows, macOS and Linux.",
+      "original_text": "Talk to your PC. It does the work. An open-source alternative to OpenAI Skydive and other computer-use agents: one 5 MB Go binary, any model, Windows, macOS and Linux.",
+      "display_line": "🆕 [60.6分 ⭐4] HosniBelfeki/actilo",
+      "url": "https://github.com/HosniBelfeki/actilo"
+    },
+    {
+      "id": "repo:1502947230",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.5,
+      "stars": 3,
+      "points": 0,
+      "name": "Carlox2777/desktop-control-mcp",
+      "title": "Carlox2777/desktop-control-mcp",
+      "description": "Fast, lightweight MCP server for Windows desktop control — no external API keys required.",
+      "original_text": "Fast, lightweight MCP server for Windows desktop control — no external API keys required.",
+      "display_line": "🆕 [60.5分 ⭐3] Carlox2777/desktop-control-mcp",
+      "url": "https://github.com/Carlox2777/desktop-control-mcp"
+    }
+  ]
+}
