@@ -1,33 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-20
+- 日期：2026-12-21
 - 时区：Asia/Shanghai
-- 条目：4
+- 条目：3
 
-## 1. crocs/redhand
+## 1. suwubee/browserbot
 
-- 信号：72.8 分 · 23 stars
-- 链接：https://github.com/crocs/redhand
+- 信号：65.6 分 · 2 stars
+- 链接：https://github.com/suwubee/browserbot
 
-Catch AI coding agents weakening tests before they say “Done”. Local Stop hooks, CLI and MCP for Claude Code, Codex, Cursor and Antigravity. Zero runtime dependencies.
+Open-source browser automation extension for Chrome and Edge: recorder, AI agent and MCP server for Claude Code, Cursor and Codex. Web scraping, RPA, scheduling. 浏览器自动化插件：录制、AI、MCP、网页抓取。
 
-## 2. hehee9/codex-io
+## 2. AtomikSage/win-admin-mcp
 
-- 信号：65.7 分 · 17 stars
-- 链接：https://github.com/hehee9/codex-io
+- 信号：55.8 分 · 2 stars
+- 链接：https://github.com/AtomikSage/win-admin-mcp
 
-Faster alternatives to Codex’s built-in tools for Windows and Chrome. / Codex 내장 도구보다 빠르게 Windows 앱과 Chrome을 제어하는 로컬 MCP 서버입니다.
+MCP server giving AI agents real sysadmin powers on Windows: 33 tools - services, startup, hosts, disks, processes, network, screenshot, Wake-on-LAN. Single Python file, zero dependencies
 
-## 3. HosniBelfeki/actilo
+## 3. minpeter/iosmux
 
-- 信号：60.6 分 · 4 stars
-- 链接：https://github.com/HosniBelfeki/actilo
+- 信号：54.4 分 · 10 stars
+- 链接：https://github.com/minpeter/iosmux
 
-Talk to your PC. It does the work. An open-source alternative to OpenAI Skydive and other computer-use agents: one 5 MB Go binary, any model, Windows, macOS and Linux.
-
-## 4. Carlox2777/desktop-control-mcp
-
-- 信号：60.5 分 · 3 stars
-- 链接：https://github.com/Carlox2777/desktop-control-mcp
-
-Fast, lightweight MCP server for Windows desktop control — no external API keys required.
+Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.

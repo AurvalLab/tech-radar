@@ -366,7 +366,10 @@
     "repo:1503384240",
     "repo:1503403119",
     "repo:1503183484",
-    "repo:1502947230"
+    "repo:1502947230",
+    "repo:1504568783",
+    "repo:1504746563",
+    "repo:1504529408"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -735,7 +738,10 @@
     "https://github.com/crocs/redhand",
     "https://github.com/hehee9/codex-io",
     "https://github.com/HosniBelfeki/actilo",
-    "https://github.com/Carlox2777/desktop-control-mcp"
+    "https://github.com/Carlox2777/desktop-control-mcp",
+    "https://github.com/suwubee/browserbot",
+    "https://github.com/AtomikSage/win-admin-mcp",
+    "https://github.com/minpeter/iosmux"
   ],
-  "last_checked": "2026-12-20T01:59:45.063020+00:00"
+  "last_checked": "2026-12-21T02:19:45.831792+00:00"
 }

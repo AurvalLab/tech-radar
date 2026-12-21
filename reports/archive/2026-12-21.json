@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-21",
+  "generated_at": "2026-12-21T02:19:45.830645+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1504568783",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 65.6,
+      "stars": 2,
+      "points": 0,
+      "name": "suwubee/browserbot",
+      "title": "suwubee/browserbot",
+      "description": "Open-source browser automation extension for Chrome and Edge: recorder, AI agent and MCP server for Claude Code, Cursor and Codex. Web scraping, RPA, scheduling. 浏览器自动化插件：录制、AI、MCP、网页抓取。",
+      "original_text": "Open-source browser automation extension for Chrome and Edge: recorder, AI agent and MCP server for Claude Code, Cursor and Codex. Web scraping, RPA, scheduling. 浏览器自动化插件：录制、AI、MCP、网页抓取。",
+      "display_line": "🆕 [65.6分 ⭐2] suwubee/browserbot",
+      "url": "https://github.com/suwubee/browserbot"
+    },
+    {
+      "id": "repo:1504746563",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 55.8,
+      "stars": 2,
+      "points": 0,
+      "name": "AtomikSage/win-admin-mcp",
+      "title": "AtomikSage/win-admin-mcp",
+      "description": "MCP server giving AI agents real sysadmin powers on Windows: 33 tools - services, startup, hosts, disks, processes, network, screenshot, Wake-on-LAN. Single Python file, zero dependencies",
+      "original_text": "MCP server giving AI agents real sysadmin powers on Windows: 33 tools - services, startup, hosts, disks, processes, network, screenshot, Wake-on-LAN. Single Python file, zero dependencies",
+      "display_line": "🆕 [55.8分 ⭐2] AtomikSage/win-admin-mcp",
+      "url": "https://github.com/AtomikSage/win-admin-mcp"
+    },
+    {
+      "id": "repo:1504529408",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 54.4,
+      "stars": 10,
+      "points": 0,
+      "name": "minpeter/iosmux",
+      "title": "minpeter/iosmux",
+      "description": "Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.",
+      "original_text": "Linux-first Apple dev toolkit for coding agents — one MIT Rust binary & MCP server for x86sim, remote xcodebuild, USB/RSD devices, vphone, QA, and shipping.",
+      "display_line": "🆕 [54.4分 ⭐10] minpeter/iosmux",
+      "url": "https://github.com/minpeter/iosmux"
+    }
+  ]
+}
