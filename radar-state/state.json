@@ -369,7 +369,11 @@
     "repo:1502947230",
     "repo:1504568783",
     "repo:1504746563",
-    "repo:1504529408"
+    "repo:1504529408",
+    "repo:1501192033",
+    "repo:1506017017",
+    "repo:1504593201",
+    "repo:1505060084"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -741,7 +745,11 @@
     "https://github.com/Carlox2777/desktop-control-mcp",
     "https://github.com/suwubee/browserbot",
     "https://github.com/AtomikSage/win-admin-mcp",
-    "https://github.com/minpeter/iosmux"
+    "https://github.com/minpeter/iosmux",
+    "https://github.com/ftooling/fcode",
+    "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
+    "https://github.com/qybaihe/skyphone",
+    "https://github.com/jameshyojaelee/FigSmith"
   ],
-  "last_checked": "2026-12-21T02:19:45.831792+00:00"
+  "last_checked": "2026-12-22T03:58:20.489557+00:00"
 }

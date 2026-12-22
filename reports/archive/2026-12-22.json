@@ -1,0 +1,63 @@
+{
+  "report_date": "2026-12-22",
+  "generated_at": "2026-12-22T03:58:20.487958+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1501192033",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 78.2,
+      "stars": 205,
+      "points": 0,
+      "name": "ftooling/fcode",
+      "title": "ftooling/fcode",
+      "description": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "original_text": "Native Rust coding-agent harness: CLI, Ratatui TUI, Tauri v2 Desktop, MCP, ACP, and built-in /swarm",
+      "display_line": "📈 [78.2分 ⭐205] ftooling/fcode",
+      "url": "https://github.com/ftooling/fcode"
+    },
+    {
+      "id": "repo:1506017017",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 77.2,
+      "stars": 3,
+      "points": 0,
+      "name": "Utkarsh-Sinha0/noca-desktop-mcp",
+      "title": "Utkarsh-Sinha0/noca-desktop-mcp",
+      "description": "Source-available, local-first, cross-OS MCP server for NVIDIA NOCA. Unifies Desktop (:8000), Browser CDP (:8001), and Terminal (:8002) with focusless semantic actions, local OCR, DLP redaction, HMAC approvals, and audit logs.",
+      "original_text": "Source-available, local-first, cross-OS MCP server for NVIDIA NOCA. Unifies Desktop (:8000), Browser CDP (:8001), and Terminal (:8002) with focusless semantic actions, local OCR, DLP redaction, HMAC approvals, and audit logs.",
+      "display_line": "🆕 [77.2分 ⭐3] Utkarsh-Sinha0/noca-desktop-mcp",
+      "url": "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp"
+    },
+    {
+      "id": "repo:1504593201",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 73.3,
+      "stars": 439,
+      "points": 0,
+      "name": "qybaihe/skyphone",
+      "title": "qybaihe/skyphone",
+      "description": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "original_text": "Talk to your Android phone: a single-binary Rust CLI that streams your phone screen to ChatGPT's Skydive realtime computer-use engine over WebRTC and executes voice or text commands in real time.",
+      "display_line": "📈 [73.3分 ⭐439] qybaihe/skyphone",
+      "url": "https://github.com/qybaihe/skyphone"
+    },
+    {
+      "id": "repo:1505060084",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.9,
+      "stars": 24,
+      "points": 0,
+      "name": "jameshyojaelee/FigSmith",
+      "title": "jameshyojaelee/FigSmith",
+      "description": "Local-first, MIT-licensed biological figure & scientific animation studio for Desktop, Browser, and CLI — part of OpenScienceInfra.com",
+      "original_text": "Local-first, MIT-licensed biological figure & scientific animation studio for Desktop, Browser, and CLI — part of OpenScienceInfra.com",
+      "display_line": "🆕 [60.9分 ⭐24] jameshyojaelee/FigSmith",
+      "url": "https://github.com/jameshyojaelee/FigSmith"
+    }
+  ]
+}
