@@ -373,7 +373,10 @@
     "repo:1501192033",
     "repo:1506017017",
     "repo:1504593201",
-    "repo:1505060084"
+    "repo:1505060084",
+    "repo:1507798467",
+    "repo:1500995792",
+    "repo:1502507004"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -749,7 +752,10 @@
     "https://github.com/ftooling/fcode",
     "https://github.com/Utkarsh-Sinha0/noca-desktop-mcp",
     "https://github.com/qybaihe/skyphone",
-    "https://github.com/jameshyojaelee/FigSmith"
+    "https://github.com/jameshyojaelee/FigSmith",
+    "https://github.com/OnlyTerp/TerpPilot",
+    "https://github.com/chen9965/skillblock",
+    "https://github.com/binkljinokef/rea"
   ],
-  "last_checked": "2026-12-22T03:58:20.489557+00:00"
+  "last_checked": "2026-12-23T03:23:36.866305+00:00"
 }
