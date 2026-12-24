@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-24",
+  "generated_at": "2026-12-24T03:27:41.135284+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1508731235",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 58.9,
+      "stars": 1,
+      "points": 0,
+      "name": "dineshvg/agent-board",
+      "title": "dineshvg/agent-board",
+      "description": "Local coordination hub for coding agents: resource locks, shared tasks and messages over CLI and MCP, with a web console. Python standard library and SQLite.",
+      "original_text": "Local coordination hub for coding agents: resource locks, shared tasks and messages over CLI and MCP, with a web console. Python standard library and SQLite.",
+      "display_line": "🆕 [58.9分 ⭐1] dineshvg/agent-board",
+      "url": "https://github.com/dineshvg/agent-board"
+    },
+    {
+      "id": "repo:1508358668",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.6,
+      "stars": 11,
+      "points": 0,
+      "name": "voyager67/freefall-windows",
+      "title": "voyager67/freefall-windows",
+      "description": "🪂 Freefall for Windows — The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. Voice + screen AI desktop agent built with Rust & Tauri v2. Works with Gemini, OpenAI, Claude & local Ollama.",
+      "original_text": "🪂 Freefall for Windows — The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. Voice + screen AI desktop agent built with Rust & Tauri v2. Works with Gemini, OpenAI, Claude & local Ollama.",
+      "display_line": "🆕 [56.6分 ⭐11] voyager67/freefall-windows",
+      "url": "https://github.com/voyager67/freefall-windows"
+    },
+    {
+      "id": "repo:1508008728",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 55.7,
+      "stars": 19,
+      "points": 0,
+      "name": "robzilla1738/blood-computer-use",
+      "title": "robzilla1738/blood-computer-use",
+      "description": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
+      "original_text": "Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.",
+      "display_line": "🆕 [55.7分 ⭐19] robzilla1738/blood-computer-use",
+      "url": "https://github.com/robzilla1738/blood-computer-use"
+    }
+  ]
+}
