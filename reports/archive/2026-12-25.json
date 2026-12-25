@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-25",
+  "generated_at": "2026-12-25T03:13:17.003012+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1506046285",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 67.4,
+      "stars": 247,
+      "points": 0,
+      "name": "abdelrahmanwesamgad/agentaudit",
+      "title": "abdelrahmanwesamgad/agentaudit",
+      "description": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+      "original_text": "Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.",
+      "display_line": "📈 [67.4分 ⭐247] abdelrahmanwesamgad/agentaudit",
+      "url": "https://github.com/abdelrahmanwesamgad/agentaudit"
+    },
+    {
+      "id": "repo:1509884670",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 61.7,
+      "stars": 3,
+      "points": 0,
+      "name": "isitOmYESITIS/HellDive",
+      "title": "isitOmYESITIS/HellDive",
+      "description": "Open-source, model-agnostic, privacy-first Windows alternative to OpenAI Skydive. Pure Rust + Tauri v2 + SolidJS — voice, screen understanding, visual overlays, and zero telemetry.",
+      "original_text": "Open-source, model-agnostic, privacy-first Windows alternative to OpenAI Skydive. Pure Rust + Tauri v2 + SolidJS — voice, screen understanding, visual overlays, and zero telemetry.",
+      "display_line": "🆕 [61.7分 ⭐3] isitOmYESITIS/HellDive",
+      "url": "https://github.com/isitOmYESITIS/HellDive"
+    },
+    {
+      "id": "repo:1506879373",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 61.6,
+      "stars": 948,
+      "points": 0,
+      "name": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "title": "xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "description": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "original_text": "LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。",
+      "display_line": "📈 [61.6分 ⭐948] xingrui7878-crypto/LokoSpace-AI-Desktop",
+      "url": "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop"
+    }
+  ]
+}

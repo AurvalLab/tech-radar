@@ -1,26 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-24
+- 日期：2026-12-25
 - 时区：Asia/Shanghai
 - 条目：3
 
-## 1. dineshvg/agent-board
+## 1. abdelrahmanwesamgad/agentaudit
 
-- 信号：58.9 分 · 1 stars
-- 链接：https://github.com/dineshvg/agent-board
+- 信号：67.4 分 · 247 stars
+- 链接：https://github.com/abdelrahmanwesamgad/agentaudit
 
-Local coordination hub for coding agents: resource locks, shared tasks and messages over CLI and MCP, with a web console. Python standard library and SQLite.
+Check a repo before you open it: hidden auto-run tasks, disguised malware, hooks, risky MCP servers, agent permissions, exposed keys. Read-only. Rust, no dependencies.
 
-## 2. voyager67/freefall-windows
+## 2. isitOmYESITIS/HellDive
 
-- 信号：56.6 分 · 11 stars
-- 链接：https://github.com/voyager67/freefall-windows
+- 信号：61.7 分 · 3 stars
+- 链接：https://github.com/isitOmYESITIS/HellDive
 
-🪂 Freefall for Windows — The #1 open-source OpenAI Skydive alternative, now native on Windows 10/11. Talk, it clicks. Voice + screen AI desktop agent built with Rust & Tauri v2. Works with Gemini, OpenAI, Claude & local Ollama.
+Open-source, model-agnostic, privacy-first Windows alternative to OpenAI Skydive. Pure Rust + Tauri v2 + SolidJS — voice, screen understanding, visual overlays, and zero telemetry.
 
-## 3. robzilla1738/blood-computer-use
+## 3. xingrui7878-crypto/LokoSpace-AI-Desktop
 
-- 信号：55.7 分 · 19 stars
-- 链接：https://github.com/robzilla1738/blood-computer-use
+- 信号：61.6 分 · 948 stars
+- 链接：https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop
 
-Let AI agents use the apps on your Mac in the background. MCP server, CLI, C library and Blood package.
+LokoSpace AI Desktop | Forward Deployed Engineering (FDE), multi-agent collaboration, Agent Harness & AI plugin marketplace. Build and sell plugins with Claude Code, Codex and MCP. On-premises deployment & R7 edge AI appliance. 企业级 FDE 落地方案、多智能体群聊、AI 业务插件开发与商业化、私有化部署、端侧算力盒子、FDE 学习实训。
