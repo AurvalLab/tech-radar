@@ -1,0 +1,35 @@
+{
+  "report_date": "2026-12-26",
+  "generated_at": "2026-12-26T03:07:44.653019+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1511727685",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 65.8,
+      "stars": 100,
+      "points": 0,
+      "name": "farrashaykar/AnywhereMCP",
+      "title": "farrashaykar/AnywhereMCP",
+      "description": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
+      "original_text": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
+      "display_line": "🆕 [65.8分 ⭐100] farrashaykar/AnywhereMCP",
+      "url": "https://github.com/farrashaykar/AnywhereMCP"
+    },
+    {
+      "id": "repo:1511732555",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 58.4,
+      "stars": 8,
+      "points": 0,
+      "name": "alvisevivian/swiftforge",
+      "title": "alvisevivian/swiftforge",
+      "description": "Local Swift and Apple project analysis, terminal dashboard, Agent Skills, MCP server, and reproducible model benchmarks.",
+      "original_text": "Local Swift and Apple project analysis, terminal dashboard, Agent Skills, MCP server, and reproducible model benchmarks.",
+      "display_line": "🆕 [58.4分 ⭐8] alvisevivian/swiftforge",
+      "url": "https://github.com/alvisevivian/swiftforge"
+    }
+  ]
+}
