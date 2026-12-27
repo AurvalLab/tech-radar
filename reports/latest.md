@@ -1,19 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-26
+- 日期：2026-12-27
 - 时区：Asia/Shanghai
-- 条目：2
+- 条目：3
 
-## 1. farrashaykar/AnywhereMCP
+## 1. lusor-ai/blood-phone
 
-- 信号：65.8 分 · 100 stars
-- 链接：https://github.com/farrashaykar/AnywhereMCP
+- 信号：69.4 分 · 20 stars
+- 链接：https://github.com/lusor-ai/blood-phone
 
-A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.
+Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.
 
-## 2. alvisevivian/swiftforge
+## 2. RealtimeAgents/lighten
 
-- 信号：58.4 分 · 8 stars
-- 链接：https://github.com/alvisevivian/swiftforge
+- 信号：60.4 分 · 3 stars
+- 链接：https://github.com/RealtimeAgents/lighten
 
-Local Swift and Apple project analysis, terminal dashboard, Agent Skills, MCP server, and reproducible model benchmarks.
+Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.
+
+## 3. context-dot-dev/blood-browser
+
+- 信号：57.4 分 · 2168 stars
+- 链接：https://github.com/context-dot-dev/blood-browser
+
+A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file

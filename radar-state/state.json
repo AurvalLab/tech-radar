@@ -384,7 +384,10 @@
     "repo:1509884670",
     "repo:1506879373",
     "repo:1511727685",
-    "repo:1511732555"
+    "repo:1511732555",
+    "repo:1512637949",
+    "repo:1512341226",
+    "repo:1511877451"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -771,7 +774,10 @@
     "https://github.com/isitOmYESITIS/HellDive",
     "https://github.com/xingrui7878-crypto/LokoSpace-AI-Desktop",
     "https://github.com/farrashaykar/AnywhereMCP",
-    "https://github.com/alvisevivian/swiftforge"
+    "https://github.com/alvisevivian/swiftforge",
+    "https://github.com/lusor-ai/blood-phone",
+    "https://github.com/RealtimeAgents/lighten",
+    "https://github.com/context-dot-dev/blood-browser"
   ],
-  "last_checked": "2026-12-26T03:07:44.653850+00:00"
+  "last_checked": "2026-12-27T02:40:16.719333+00:00"
 }

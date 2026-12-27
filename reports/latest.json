@@ -1,35 +1,49 @@
 {
-  "report_date": "2026-12-26",
-  "generated_at": "2026-12-26T03:07:44.653019+00:00",
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T02:40:16.718472+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1511727685",
+      "id": "repo:1512637949",
       "type": "new",
       "emoji": "🆕",
-      "score": 65.8,
-      "stars": 100,
+      "score": 69.4,
+      "stars": 20,
       "points": 0,
-      "name": "farrashaykar/AnywhereMCP",
-      "title": "farrashaykar/AnywhereMCP",
-      "description": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
-      "original_text": "A lightweight, self-hosted MCP gateway built in Rust. Connect AI agents from web or desktop clients to your development machines, servers, and VPS through secure tunnels, with configurable permissions, human approvals, shared memory, and extensible automation.",
-      "display_line": "🆕 [65.8分 ⭐100] farrashaykar/AnywhereMCP",
-      "url": "https://github.com/farrashaykar/AnywhereMCP"
+      "name": "lusor-ai/blood-phone",
+      "title": "lusor-ai/blood-phone",
+      "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "original_text": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "display_line": "🆕 [69.4分 ⭐20] lusor-ai/blood-phone",
+      "url": "https://github.com/lusor-ai/blood-phone"
     },
     {
-      "id": "repo:1511732555",
+      "id": "repo:1512341226",
       "type": "new",
       "emoji": "🆕",
-      "score": 58.4,
-      "stars": 8,
+      "score": 60.4,
+      "stars": 3,
       "points": 0,
-      "name": "alvisevivian/swiftforge",
-      "title": "alvisevivian/swiftforge",
-      "description": "Local Swift and Apple project analysis, terminal dashboard, Agent Skills, MCP server, and reproducible model benchmarks.",
-      "original_text": "Local Swift and Apple project analysis, terminal dashboard, Agent Skills, MCP server, and reproducible model benchmarks.",
-      "display_line": "🆕 [58.4分 ⭐8] alvisevivian/swiftforge",
-      "url": "https://github.com/alvisevivian/swiftforge"
+      "name": "RealtimeAgents/lighten",
+      "title": "RealtimeAgents/lighten",
+      "description": "Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.",
+      "original_text": "Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.",
+      "display_line": "🆕 [60.4分 ⭐3] RealtimeAgents/lighten",
+      "url": "https://github.com/RealtimeAgents/lighten"
+    },
+    {
+      "id": "repo:1511877451",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 57.4,
+      "stars": 2168,
+      "points": 0,
+      "name": "context-dot-dev/blood-browser",
+      "title": "context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "original_text": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "display_line": "📈 [57.4分 ⭐2168] context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser"
     }
   ]
 }

@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-27",
+  "generated_at": "2026-12-27T02:40:16.718472+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1512637949",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 69.4,
+      "stars": 20,
+      "points": 0,
+      "name": "lusor-ai/blood-phone",
+      "title": "lusor-ai/blood-phone",
+      "description": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "original_text": "Pure-Blood mobile phone CLI and stdio MCP server (1.5 MB single binary, ~1 ms cold start, zero deps). For zero-Xcode iOS 27+ see lusor-ai/phone-cli.",
+      "display_line": "🆕 [69.4分 ⭐20] lusor-ai/blood-phone",
+      "url": "https://github.com/lusor-ai/blood-phone"
+    },
+    {
+      "id": "repo:1512341226",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 60.4,
+      "stars": 3,
+      "points": 0,
+      "name": "RealtimeAgents/lighten",
+      "title": "RealtimeAgents/lighten",
+      "description": "Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.",
+      "original_text": "Open-source Skydive with self-evolving policies, agent teams and long-running tasks. Use any model, swap any part.",
+      "display_line": "🆕 [60.4分 ⭐3] RealtimeAgents/lighten",
+      "url": "https://github.com/RealtimeAgents/lighten"
+    },
+    {
+      "id": "repo:1511877451",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 57.4,
+      "stars": 2168,
+      "points": 0,
+      "name": "context-dot-dev/blood-browser",
+      "title": "context-dot-dev/blood-browser",
+      "description": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "original_text": "A headless browser written from scratch in Blood: HTML, Markdown, screenshots, Playwright, Puppeteer, Selenium and MCP in one file",
+      "display_line": "📈 [57.4分 ⭐2168] context-dot-dev/blood-browser",
+      "url": "https://github.com/context-dot-dev/blood-browser"
+    }
+  ]
+}
