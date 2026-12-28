@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-28",
+  "generated_at": "2026-12-28T02:56:19.792718+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1506941140",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 72.0,
+      "stars": 503,
+      "points": 0,
+      "name": "realMatthewhsu/folkbench-mcp",
+      "title": "realMatthewhsu/folkbench-mcp",
+      "description": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "original_text": "Folkbench MCP 服务器（MCP Server）｜在 Claude Code、Codex、Cursor 和 VS Code 中查 AI API 中转站推荐与测评。GPT、Claude、Gemini 中转站哪个好？用中转测评工具按模型查中转站排名、可用率、首字延迟和降智检测记录。想找便宜中转站？按 Token 用量做中转站价格对比，查看 API 价格和预估费用。支持中转站比价、稳定性排行榜和成本排行榜。",
+      "display_line": "📈 [72.0分 ⭐503] realMatthewhsu/folkbench-mcp",
+      "url": "https://github.com/realMatthewhsu/folkbench-mcp"
+    },
+    {
+      "id": "repo:1513198617",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 69.7,
+      "stars": 3,
+      "points": 0,
+      "name": "PlayzAe/pc-bridge",
+      "title": "PlayzAe/pc-bridge",
+      "description": "Free AI that controls your PC. Let ChatGPT, Gemini, Qwen, Duck.ai, Meta AI and Kimi see your screen, click, type, edit files and review code on Windows. No API key, no subscription.",
+      "original_text": "Free AI that controls your PC. Let ChatGPT, Gemini, Qwen, Duck.ai, Meta AI and Kimi see your screen, click, type, edit files and review code on Windows. No API key, no subscription.",
+      "display_line": "🆕 [69.7分 ⭐3] PlayzAe/pc-bridge",
+      "url": "https://github.com/PlayzAe/pc-bridge"
+    },
+    {
+      "id": "repo:1513414907",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 59.0,
+      "stars": 52,
+      "points": 0,
+      "name": "fuzionix/muse-os",
+      "title": "fuzionix/muse-os",
+      "description": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+      "original_text": "A desktop-style Muse Space with files, terminal, editor, previews, and live system status.",
+      "display_line": "🆕 [59.0分 ⭐52] fuzionix/muse-os",
+      "url": "https://github.com/fuzionix/muse-os"
+    }
+  ]
+}
