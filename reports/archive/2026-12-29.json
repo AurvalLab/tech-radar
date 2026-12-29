@@ -1,0 +1,63 @@
+{
+  "report_date": "2026-12-29",
+  "generated_at": "2026-12-29T04:42:35.599308+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1508093190",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 80.9,
+      "stars": 695,
+      "points": 0,
+      "name": "sherwinvishesh/bungee",
+      "title": "sherwinvishesh/bungee",
+      "description": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "original_text": "The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.",
+      "display_line": "📈 [80.9分 ⭐695] sherwinvishesh/bungee",
+      "url": "https://github.com/sherwinvishesh/bungee"
+    },
+    {
+      "id": "repo:1511521243",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 75.4,
+      "stars": 680,
+      "points": 0,
+      "name": "AliSharjeell/BUADive",
+      "title": "AliSharjeell/BUADive",
+      "description": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "original_text": "Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task",
+      "display_line": "📈 [75.4分 ⭐680] AliSharjeell/BUADive",
+      "url": "https://github.com/AliSharjeell/BUADive"
+    },
+    {
+      "id": "repo:1512590097",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 70.2,
+      "stars": 191,
+      "points": 0,
+      "name": "skydivelight/SkydiveLight",
+      "title": "skydivelight/SkydiveLight",
+      "description": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "original_text": "A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.",
+      "display_line": "📈 [70.2分 ⭐191] skydivelight/SkydiveLight",
+      "url": "https://github.com/skydivelight/SkydiveLight"
+    },
+    {
+      "id": "repo:1515207007",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 69.2,
+      "stars": 7,
+      "points": 0,
+      "name": "carrot1991/agy-pdd",
+      "title": "carrot1991/agy-pdd",
+      "description": "Fast, rigorous, token-efficient autonomous engineering loop plugin for Google Antigravity (CLI/Desktop/IDE): tiered S/M/L routing, 0-token quality gate, and independent dual-axis code review.",
+      "original_text": "Fast, rigorous, token-efficient autonomous engineering loop plugin for Google Antigravity (CLI/Desktop/IDE): tiered S/M/L routing, 0-token quality gate, and independent dual-axis code review.",
+      "display_line": "🆕 [69.2分 ⭐7] carrot1991/agy-pdd",
+      "url": "https://github.com/carrot1991/agy-pdd"
+    }
+  ]
+}

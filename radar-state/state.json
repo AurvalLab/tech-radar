@@ -390,7 +390,11 @@
     "repo:1511877451",
     "repo:1506941140",
     "repo:1513198617",
-    "repo:1513414907"
+    "repo:1513414907",
+    "repo:1508093190",
+    "repo:1511521243",
+    "repo:1512590097",
+    "repo:1515207007"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -783,7 +787,11 @@
     "https://github.com/context-dot-dev/blood-browser",
     "https://github.com/realMatthewhsu/folkbench-mcp",
     "https://github.com/PlayzAe/pc-bridge",
-    "https://github.com/fuzionix/muse-os"
+    "https://github.com/fuzionix/muse-os",
+    "https://github.com/sherwinvishesh/bungee",
+    "https://github.com/AliSharjeell/BUADive",
+    "https://github.com/skydivelight/SkydiveLight",
+    "https://github.com/carrot1991/agy-pdd"
   ],
-  "last_checked": "2026-12-28T02:56:19.793822+00:00"
+  "last_checked": "2026-12-29T04:42:35.600493+00:00"
 }
