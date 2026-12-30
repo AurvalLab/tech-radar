@@ -1,0 +1,49 @@
+{
+  "report_date": "2026-12-30",
+  "generated_at": "2026-12-30T03:34:28.517366+00:00",
+  "timezone": "Asia/Shanghai",
+  "items": [
+    {
+      "id": "repo:1516403733",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 78.8,
+      "stars": 2089,
+      "points": 0,
+      "name": "andrew-babo/gflow4ai",
+      "title": "andrew-babo/gflow4ai",
+      "description": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "original_text": "GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.",
+      "display_line": "🆕 [78.8分 ⭐2089] andrew-babo/gflow4ai",
+      "url": "https://github.com/andrew-babo/gflow4ai"
+    },
+    {
+      "id": "repo:1517349518",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 73.5,
+      "stars": 21,
+      "points": 0,
+      "name": "vibheksoni/skydive-sdk",
+      "title": "vibheksoni/skydive-sdk",
+      "description": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+      "original_text": "Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.",
+      "display_line": "🆕 [73.5分 ⭐21] vibheksoni/skydive-sdk",
+      "url": "https://github.com/vibheksoni/skydive-sdk"
+    },
+    {
+      "id": "repo:1509891167",
+      "type": "trend",
+      "emoji": "📈",
+      "score": 58.3,
+      "stars": 279,
+      "points": 0,
+      "name": "justianbuilds/OpenPersonGS",
+      "title": "justianbuilds/OpenPersonGS",
+      "description": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "original_text": "Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.",
+      "display_line": "📈 [58.3分 ⭐279] justianbuilds/OpenPersonGS",
+      "url": "https://github.com/justianbuilds/OpenPersonGS"
+    }
+  ]
+}

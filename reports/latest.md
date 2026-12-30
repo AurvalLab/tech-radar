@@ -1,33 +1,26 @@
 # 技术雷达日报
 
-- 日期：2026-12-29
+- 日期：2026-12-30
 - 时区：Asia/Shanghai
-- 条目：4
+- 条目：3
 
-## 1. sherwinvishesh/bungee
+## 1. andrew-babo/gflow4ai
 
-- 信号：80.9 分 · 695 stars
-- 链接：https://github.com/sherwinvishesh/bungee
+- 信号：78.8 分 · 2089 stars
+- 链接：https://github.com/andrew-babo/gflow4ai
 
-The open-source desktop agent you can rewind. Say the job, watch it done in your apps, snap it back.
+GFlow for AI Agents — a free, open-source Windows studio that lets Claude, ChatGPT, Cursor or any MCP/REST agent create images and videos with your own Google Flow accounts.
 
-## 2. AliSharjeell/BUADive
+## 2. vibheksoni/skydive-sdk
 
-- 信号：75.4 分 · 680 stars
-- 链接：https://github.com/AliSharjeell/BUADive
+- 信号：73.5 分 · 21 stars
+- 链接：https://github.com/vibheksoni/skydive-sdk
 
-Ultra Fast Computer Use Agent Built in Rust. Speak while it works. Change your mind mid task
+Run ChatGPT's Skydive computer-use client against your own local server: proof of concept with Python SDK, MCP server, screen and voice capture, and any vision model. No ChatGPT login.
 
-## 3. skydivelight/SkydiveLight
+## 3. justianbuilds/OpenPersonGS
 
-- 信号：70.2 分 · 191 stars
-- 链接：https://github.com/skydivelight/SkydiveLight
+- 信号：58.3 分 · 279 stars
+- 链接：https://github.com/justianbuilds/OpenPersonGS
 
-A fully open-source computer use agent framework with real-time, full-duplex audio and video. It reasons continuously, responds quickly, and runs indefinitely. Inspired by Skydive.
-
-## 4. carrot1991/agy-pdd
-
-- 信号：69.2 分 · 7 stars
-- 链接：https://github.com/carrot1991/agy-pdd
-
-Fast, rigorous, token-efficient autonomous engineering loop plugin for Google Antigravity (CLI/Desktop/IDE): tiered S/M/L routing, 0-token quality gate, and independent dual-axis code review.
+Open-source single-photo to 3D Gaussian Splatting (3DGS) human avatar & portrait pipeline for 1x GPU (RTX 3090/4090/5090). 1.63M-splat 60fps 3D human with agent skill, QA sweep & offline WebGL viewer. Built by @justianbuilds.
