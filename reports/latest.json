@@ -1,49 +1,49 @@
 {
-  "report_date": "2026-12-31",
-  "generated_at": "2026-12-31T03:44:37.585241+00:00",
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01T03:51:09.831034+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
     {
-      "id": "repo:1511747999",
-      "type": "trend",
-      "emoji": "📈",
-      "score": 80.9,
-      "stars": 380,
-      "points": 0,
-      "name": "lusor-ai/phone-cli",
-      "title": "lusor-ai/phone-cli",
-      "description": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
-      "original_text": "Control real iPhones (iOS 27+, zero Xcode) and Androids from the command line or MCP.",
-      "display_line": "📈 [80.9分 ⭐380] lusor-ai/phone-cli",
-      "url": "https://github.com/lusor-ai/phone-cli"
-    },
-    {
-      "id": "repo:1517399818",
+      "id": "repo:1518993762",
       "type": "new",
       "emoji": "🆕",
-      "score": 75.3,
-      "stars": 4,
+      "score": 76.3,
+      "stars": 308,
       "points": 0,
-      "name": "vibheksoni/chatgpt-computer-use-mcp",
-      "title": "vibheksoni/chatgpt-computer-use-mcp",
-      "description": "ChatGPT's computer use for any AI agent. A local Windows MCP server and JavaScript SDK for Claude, Cursor, Codex and VS Code. No ChatGPT app, login or API key.",
-      "original_text": "ChatGPT's computer use for any AI agent. A local Windows MCP server and JavaScript SDK for Claude, Cursor, Codex and VS Code. No ChatGPT app, login or API key.",
-      "display_line": "🆕 [75.3分 ⭐4] vibheksoni/chatgpt-computer-use-mcp",
-      "url": "https://github.com/vibheksoni/chatgpt-computer-use-mcp"
+      "name": "KinGao294/voicedive",
+      "title": "KinGao294/voicedive",
+      "description": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+      "original_text": "🎙️ 开源版 OpenAI SkyDive（~2MB 纯 Swift）：动口不动手控 Mac，支持语音驱动所有 AI Agent 与微信、飞书等诸多软件！免 ChatGPT Pro 每小时几毛钱，本机零 Token 语音回话 + 蓝光圈 UI + 搭载记忆模块系统。Open-source SkyDive for macOS (~2MB Swift): voice-control your Mac, all AI agents, WeChat & Feishu for pennies/hr.",
+      "display_line": "🆕 [76.3分 ⭐308] KinGao294/voicedive",
+      "url": "https://github.com/KinGao294/voicedive"
     },
     {
-      "id": "repo:1516759185",
+      "id": "repo:1516139447",
       "type": "trend",
       "emoji": "📈",
-      "score": 58.0,
-      "stars": 448,
+      "score": 57.1,
+      "stars": 287,
       "points": 0,
-      "name": "anomalyco/bleed",
-      "title": "anomalyco/bleed",
-      "description": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "original_text": "A design tool in your browser. Layout, photo editing, live shaders, and code on one canvas, for people and agents. Free, no account.",
-      "display_line": "📈 [58.0分 ⭐448] anomalyco/bleed",
-      "url": "https://github.com/anomalyco/bleed"
+      "name": "Keven-Crick/hardwire",
+      "title": "Keven-Crick/hardwire",
+      "description": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "original_text": "Local AI agent workbench for ESP32, Arduino, Raspberry Pi Pico, and STM32. Plans 3D wiring from the parts you own, writes & flashes firmware, tests on virtual or real boards, and generates printable cases.",
+      "display_line": "📈 [57.1分 ⭐287] Keven-Crick/hardwire",
+      "url": "https://github.com/Keven-Crick/hardwire"
+    },
+    {
+      "id": "repo:1518865713",
+      "type": "new",
+      "emoji": "🆕",
+      "score": 56.1,
+      "stars": 5,
+      "points": 0,
+      "name": "yyqq751429-source/win-git-bash-mcp",
+      "title": "yyqq751429-source/win-git-bash-mcp",
+      "description": "Zero-dependency Windows Git Bash MCP server for AI coding agents (Codex, Claude Code, Cursor, Antigravity)",
+      "original_text": "Zero-dependency Windows Git Bash MCP server for AI coding agents (Codex, Claude Code, Cursor, Antigravity)",
+      "display_line": "🆕 [56.1分 ⭐5] yyqq751429-source/win-git-bash-mcp",
+      "url": "https://github.com/yyqq751429-source/win-git-bash-mcp"
     }
   ]
 }
