@@ -403,7 +403,11 @@
     "repo:1516759185",
     "repo:1518993762",
     "repo:1516139447",
-    "repo:1518865713"
+    "repo:1518865713",
+    "repo:1520674662",
+    "repo:1520291363",
+    "repo:1520059895",
+    "repo:1521021729"
   ],
   "seen_urls": [
     "https://github.com/nduc99911/repo-context-mcp",
@@ -809,7 +813,11 @@
     "https://github.com/anomalyco/bleed",
     "https://github.com/KinGao294/voicedive",
     "https://github.com/Keven-Crick/hardwire",
-    "https://github.com/yyqq751429-source/win-git-bash-mcp"
+    "https://github.com/yyqq751429-source/win-git-bash-mcp",
+    "https://github.com/curta-ai/flyhand",
+    "https://github.com/KanakSaini04/Agent_GUI",
+    "https://github.com/Corodin1/smawl",
+    "https://github.com/AI2ROOT/ai2root-mcp"
   ],
-  "last_checked": "2027-01-01T03:51:09.832265+00:00"
+  "last_checked": "2027-01-02T03:32:28.055753+00:00"
 }
